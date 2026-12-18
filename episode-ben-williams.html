@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Snyk: one language community, then fix-PR loops | Lenny's tactics</title>
+<meta name="description" content="Snyk's VP of Product on winning Node.js developers first, the branded fix-PR loop, and why self-serve monetization stalled until sales arrived.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23ffffff%27/%3E%3Cpath d=%27M14 44V20h6v18h12v6z%27 fill=%27%23b8492a%27/%3E%3Cpath d=%27M38 44V20h6l6 12 6-12h6v24h-6V31l-6 11-6-11v13z%27 fill=%27%23111111%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css?v=4">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Lenny&rsquo;s <span>Tactics</span></div>
+  <div class="spacer"></div>
+  <a class="counter" href="index.html">All episodes</a>
+</header>
+<main class="ep">
+  <a class="btn quiet back" href="index.html"><span class="arw">&larr;</span> All tactics</a>
+
+  <div class="ep-head">
+    <div class="ep-kicker"><span class="chip stage">0 to 1</span><span class="chip type">product-led</span><span class="chip type">acquisition</span></div>
+    <h1 class="serif">Snyk got its first 100 users from one language community, then built loops that signed developers up without a sales call</h1>
+    <p class="who"><b>Ben Williams</b>, VP of Product at Snyk. Previously led product design and growth at CloudBees, and worked on product strategy in IBM's Rational developer tooling group.</p>
+    <div class="meta">
+      <span>6 November 2022</span>
+      <a href="https://www.youtube.com/watch?v=21sFTZzIfUk" target="_blank" rel="noopener">Listen to the episode</a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>What Snyk was doing then</h2>
+    <p>When Snyk's founders started in 2015, application security was sold top down to CISOs and AppSec teams and the tooling slowed developers down: long feedback loops, findings thrown over the wall, low adoption. Snyk bet the opposite way, that developers would own the security of their own code if the tooling had far less friction than what existed.</p>
+    <p>The company started as a command line tool for developers working with open source dependencies, free to use from day one, and deliberately narrowed to one community: developers building Node.js applications who wanted to know whether the open source packages they pulled in were vulnerable. By the time Ben Williams joined to build the growth org, Snyk had a fast-growing free user base and no proven self-serve revenue path; it later reached a valuation of $8.6 billion after its Series F.</p>
+  </div>
+
+  <div class="sec">
+    <h2>What Ben actually said</h2>
+    <p>Snyk's wedge was a single persona in a single context: Node.js developers who wanted to know whether the open source dependencies in their apps were secure. Ben Williams describes why that narrowness mattered. A JavaScript developer does not care whether the tool supports Golang or Rust, but absolutely cares if a key feature like automated package upgrades is missing for their ecosystem. Depth first meant the founders could build something genuinely compelling for a real problem in a reasonable amount of time, and only then widen.</p>
+    <p>The first hundred or so users came from the founders going all in on that community. They presented at developer conferences and meetups, built online content, and repeated one question to the community: do you have known vulnerabilities in your apps? Guy and Assaf first unveiled Snyk at the Velocity Conference in Amsterdam. Snyk was free to use from day one, and Ben estimates the company had maybe around 5,000 free users before there were any attempts at monetization at all.</p>
+    <p>The scale of the wedge was bigger than it looked. At the time, NPM hosted around 200,000 open source packages, downloaded something like 2.5 billion times a month by over 2 million developers, and the average application was at least 75 percent open source libraries and components. A single vulnerable component could be exploited in every application using it, and open source was becoming a primary attack vector while its maintainers were often less security aware than the enterprises consuming their code. Narrow enough to focus, wide enough to be a real growth opportunity.</p>
+    <p>The loop that carried growth was the fix pull request. A developer signs up, connects GitHub, Snyk scans the code, finds vulnerabilities, and opens Snyk-branded pull requests that fix them. Other developers in the repo see the PR, read the explanation of the vulnerability inside it, follow the link, create accounts, connect their own repos, and the loop repeats. Because Snyk controlled the content of the pull request, it worked as both acquisition and engagement, and it kept existing users coming back.</p>
+    <p>Two more company-generated, company-distributed loops followed. Snyk Advisor indexes every package manager, scores package health and security, and automatically generates hundreds of thousands of package pages that rank when developers search for a library by name or by what it does. Security education came next: bite-size developer security lessons published in the public domain with no paywall, unlike incumbent tools that charge beyond a couple of lessons. Both were programmatic assets rather than campaigns, and Ben's point is that Snyk designed these loops into the product before product market fit arrived, so they were already running when the market clicked.</p>
+    <p>Then came the part that did not work. The first self-serve monetization efforts only saw real traction with individual developers paying a hundred dollars a month. Purchases inside larger companies did not happen as hoped, and some investors shied away from the missing revenue path. The team worked out what was missing: enterprise buyers needed governance table stakes like reporting and user management, and the product needed breadth across tech stacks because security leaders are accountable for the whole application estate. First sales and marketing hires followed, and then it unlocked.</p>
+    <p>Inside the growth org, Ben built acquisition, activation and monetization teams plus a growth platform team owning data and experimentation, each staffed with engineers, a PM, a designer, a growth marketer and decision science support under shared KPIs. That mix paid off: a growth marketer built an SEO-optimized page with no engineering help, and on the back of it the team shipped a sidecar product that let visitors scan their code without signing up. Traffic rose significantly, sign-up rate dipped as expected, new users jumped, and those users activated at higher rates.</p>
+    <p>Activation was defined around the value, not the visit. A team is activated when it fixes a vulnerability within 30 days of team creation, a habit moment found by decision scientists after mining the data for the point that most strongly correlated with still fixing vulnerabilities three months later. Snyk also tracks product-driven revenue, the revenue from customers who showed meaningful value-based activity in the product before any sales contact, and Ben says that cohort contributes a relatively greater amount to net retention.</p>
+  </div>
+
+  <div class="sec">
+    <h2>Key lessons</h2>
+    <ul>
+      <li>Pick one language, runtime or persona and own it completely before adding the next ecosystem; Snyk went deep on Node.js rather than shipping thin support for everything.</li>
+      <li>Design loops where the product itself creates artifacts other people find, such as branded fix pull requests, package pages and free lessons, so distribution happens inside the work.</li>
+      <li>Treat self-serve monetization as a later stage: build acquisition and activation muscle first, then test the revenue channel once the product connects users to value.</li>
+      <li>Define activation around the value a team gets, such as fixing a vulnerability, not around logins, and validate the milestone against retention with real cohort data.</li>
+      <li>Staff each growth team with engineers, a PM, a designer, a growth marketer and decision science under shared KPIs, or ideas die in the handoff between functions.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>The tactics, with the numbers</h2>
+    <div class="tac">
+      <p class="tt">Go deep on one language community instead of broad language support, and evangelize where those developers already gather.</p>
+      <p class="tr">NPM hosted around 200,000 packages, downloaded 2.5 billion times a month by over 2 million developers.</p>
+      <p class="tp">0 to 1</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Open branded pull requests that fix the vulnerability and explain it, so every fix recruits the next developer in the repo.</p>
+      <p class="tr">Roughly 5,000 free users accumulated before any monetization attempt.</p>
+      <p class="tp">0 to 1</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Auto-generate hundreds of thousands of package pages that rank on package name and use case.</p>
+      <p class="tr">Hundreds of thousands of programmatically generated Snyk Advisor pages.</p>
+      <p class="tp">acquisition</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Let visitors scan their code without signing up, then ask for the account.</p>
+      <p class="tr">Sign-up rate dropped a little, new users had a big bump, and activation rates rose.</p>
+      <p class="tp">activation</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Worth quoting</h2>
+    <blockquote>the first hundred or so users really just came from the founders engaging with the Node.js community and the interest that drove<cite>Ben Williams</cite></blockquote>
+        <blockquote>A JavaScript developer just won't care if you support Golang or Rust, but will absolutely care if a key feature like automated package upgrades just isn't available for their ecosystem.<cite>Ben Williams</cite></blockquote>
+        <blockquote>It's not just logging in. It's not even just finding vulnerabilities, it's fixing vulnerabilities.<cite>Ben Williams</cite></blockquote>
+  </div>
+
+  <p class="note">Summary written from the episode transcript. Numbers and quotes are the guest&rsquo;s own, taken from the recording. Full episode: <a href="https://www.youtube.com/watch?v=21sFTZzIfUk" target="_blank" rel="noopener">How Snyk built a product-led growth juggernaut | Ben Williams (VP of Product at Snyk)</a>, Lenny&rsquo;s Podcast, 6 November 2022.</p>
+</main>
+</body>
+</html>

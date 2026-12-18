@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Bolt: seven years of browser compute, then $20M ARR in two months | Lenny's tactics</title>
+<meta name="description" content="Bolt's founder on building in 90 days, going from zero to $20M ARR in two months, and why usage pricing replaced the flat AI subscription.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23ffffff%27/%3E%3Cpath d=%27M14 44V20h6v18h12v6z%27 fill=%27%23b8492a%27/%3E%3Cpath d=%27M38 44V20h6l6 12 6-12h6v24h-6V31l-6 11-6-11v13z%27 fill=%27%23111111%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css?v=4">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Lenny&rsquo;s <span>Tactics</span></div>
+  <div class="spacer"></div>
+  <a class="counter" href="index.html">All episodes</a>
+</header>
+<main class="ep">
+  <a class="btn quiet back" href="index.html"><span class="arw">&larr;</span> All tactics</a>
+
+  <div class="ep-head">
+    <div class="ep-kicker"><span class="chip stage">0 to 1</span><span class="chip type">product-led</span><span class="chip type">pricing</span></div>
+    <h1 class="serif">StackBlitz spent seven years building an operating system that runs in the browser, then shipped Bolt on top of it and hit $20M ARR in two months</h1>
+    <p class="who"><b>Eric Simons</b>, Co-founder and CEO of StackBlitz, the company behind Bolt. Started coding at 13, bootstrapped a previous company to acquisition, and built StackBlitz for seven years before launching Bolt.</p>
+    <div class="meta">
+      <span>13 March 2025</span>
+      <a href="https://www.youtube.com/watch?v=L22DtAHLmzs" target="_blank" rel="noopener">Listen to the episode</a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>What Bolt was doing then</h2>
+    <p>StackBlitz started in 2017 on one bet: that you could write an operating system in WebAssembly that boots inside a browser in about a hundred milliseconds and runs the full Node.js toolchain. The founders called it WebContainer and spent four or five years building it. It took another stretch of years to find a product people would pay for. The company bootstrapped for its first two or three years, barely spent what it raised, and was close to running out of money.</p>
+    <p>The unlock was not a new strategy but a new model. In June 2024 Anthropic's Sonnet went online and could write code reliably enough to build real apps. Eric and his co-founder had tried to build an AI coding product a year earlier and abandoned it because the output was broken and ugly. They pulled the project off the shelf, gave themselves 90 days, and launched Bolt in October 2024 with a tweet.</p>
+  </div>
+
+  <div class="sec">
+    <h2>What Eric actually said</h2>
+    <p>Bolt is a text box that turns a prompt into a full stack app. You type what you want, and an AI agent writes the code, runs the dev server, and gives you a working application in about a minute, with one-click deploys to Netlify and database integrations through Supabase. Eric's point is that the difference from other tools in the space is invisible in the interface: it is speed and reliability, and both come from the compute model underneath, which boots a dev environment in the browser instead of spinning up a cloud server.</p>
+    <p>That compute model is the whole company. Every other text-to-app product runs each user's environment on a cloud VM, which takes minutes to boot and sometimes gets stuck badly enough that support has to unstick it. StackBlitz wrote an operating system in WebAssembly that runs on the user's own CPU inside the browser. Eric's argument for why this matters at scale is blunt: there are not even a hundred million VMs to rent on the planet, but there are a billion devices that can run the work.</p>
+    <p>The browser model also pays for the free tier. Because the compute happens on the end device, serving a free user costs the company nothing, so Bolt can offer a permissive free tier without the usual problem where free servers get used for mining or DDoS attacks and have to be nerfed. That permissive tier matters because the majority of Bolt's audience turned out not to be developers at all. By the time of recording, 67 percent of users were not developers: PMs, designers, entrepreneurs who could always build products but could never get their ideas into code.</p>
+    <p>The launch itself was a tweet, and the numbers arrived faster than the team could handle. The company was at roughly $600 of ARR. Day one added $60K, about ten percent in a day, and the next day added $80K. Within two months they were at $20 million of ARR, and by recording they had crossed $30 million and were closing on $40 million with a forecast of $100 million for the year. Three million registered users and about a million monthly actives came with it, on a team of 15 to 20 people and a support team of three.</p>
+    <p>The product shipped with holes. Bolt was built in 90 days, and they reached $20 million of ARR without a mobile responsive view. Pricing broke immediately: the only plan was $9 a month, people burned through it in 48 hours, and they could not give the company more money. Within a week they rolled out usage-based plans where you could upgrade for more inference. Eric says the whole industry had been chasing the Netflix all-you-can-eat model, and that the agentic experience simply cannot be served that way because the inference cost is too high.</p>
+    <p>What made the small team work was continuity. Five, six, seven of the core people had been there five years or more, which Eric says is rare and is also the only reason the company could take a seven-year bet. Everyone has full context and full agency, so an engineer can get on a call with a user hitting a problem, fix the UI on the spot and land it without asking anyone. Every day at 8am Pacific the whole company gets on a Zoom for at least an hour, which Eric defends as the lowest-fidelity-loss option available during extreme growth.</p>
+    <p>Prioritization is a chef's judgment, not a request queue. Native mobile app support, built with Expo, was the biggest launch they had done, and people were not asking for it in meaningful numbers. Eric describes balancing triage against bets, and says the instinct only exists because of years of getting beaten up by the free market. The clearest evidence for the bet: someone who does not code built a working CRM with AI and Stripe billing in three weeks for about $300.</p>
+    <p>The growth problem Eric now expects is getting people unstuck. Bolt launched a program called Bolt Builders, a certified expert network like the Apple Store genius bar, where a stuck non-developer can pay roughly $50 an hour to talk to a human and then keep prompting. He also describes the shift in who does the work: designers and PMs writing the interface themselves, with one or two engineers reviewing pull requests, because the leverage of a front-end engineer is now enormous and only going up.</p>
+  </div>
+
+  <div class="sec">
+    <h2>Key lessons</h2>
+    <ul>
+      <li>Build the hard technical asset before you know what product it sells, but keep the burn low enough to take many shots on goal while you look.</li>
+      <li>Make the free tier cost you nothing to serve, so you can be generous without the abuse that forces everyone else to nerf it.</li>
+      <li>Ship a launch with a tweet and let demand set the roadmap; you can reach serious revenue with obvious gaps still in the product.</li>
+      <li>Price AI products by usage, not a flat all-you-can-eat subscription, because agentic inference costs make flat plans impossible to sustain.</li>
+      <li>Run one all-company sync a day during extreme growth; the cost of the hour is lower than the cost of losing context between teams.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>The tactics, with the numbers</h2>
+    <div class="tac">
+      <p class="tt">Launch with a single tweet and no launch plan, then let the demand curve set priorities.</p>
+      <p class="tr">Day one added $60K of ARR on a base of about $600, roughly ten percent in a day; $20M ARR within two months.</p>
+      <p class="tp">0 to 1</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Replace the flat subscription with usage-based plans you can upgrade the moment a user runs out.</p>
+      <p class="tr">The old $9 plan was burned through in 48 hours; new plans shipped within a week and competitors copied them.</p>
+      <p class="tp">pricing</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Run the dev environment on the user's own CPU so the free tier costs nothing and boots instantly.</p>
+      <p class="tr">The browser operating system boots in about a hundred milliseconds, against minutes for a cloud VM.</p>
+      <p class="tp">product-led</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Certify human experts who unstick non-developers when the AI stalls.</p>
+      <p class="tr">Bolt Builders experts charge around $50 an hour.</p>
+      <p class="tp">retention</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Worth quoting</h2>
+    <blockquote>in the first two months, we went from zero to 20 million of ARR<cite>Eric Simons</cite></blockquote>
+        <blockquote>Bolt's this overnight success, seven years in the making<cite>Eric Simons</cite></blockquote>
+        <blockquote>we got to 20 million of ARR without a mobile responsive view, by the way<cite>Eric Simons</cite></blockquote>
+  </div>
+
+  <p class="note">Summary written from the episode transcript. Numbers and quotes are the guest&rsquo;s own, taken from the recording. Full episode: <a href="https://www.youtube.com/watch?v=L22DtAHLmzs" target="_blank" rel="noopener">Inside Bolt: From near-death to one of the fastest-growing products in history | Eric Simons</a>, Lenny&rsquo;s Podcast, 13 March 2025.</p>
+</main>
+</body>
+</html>
