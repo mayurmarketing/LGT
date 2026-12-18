@@ -44,8 +44,10 @@
     html+='<p class="tac">'+esc(e.tactic)+'</p>';
     if(e.result) html+='<p class="res">'+hi(e.result)+'</p>';
     html+='<p class="who">'+esc(e.person)+', '+esc(e.role)+'</p>';
+    html+='<div class="card-foot">';
+    if(e.page) html+='<a class="btn" href="'+esc(e.page)+'">Read full summary <span class="arw">&rarr;</span></a>';
     html+='<a class="src" href="'+esc(e.source_url)+'" target="_blank" rel="noopener">'+esc(e.episode)+' &middot; '+esc(e.date)+'</a>';
-    if(e.page) html+='<a class="src" href="'+esc(e.page)+'" style="margin-left:14px">Read the episode page &rarr;</a>';
+    html+='</div>';
     html+='</article>';
     return html;
   }
