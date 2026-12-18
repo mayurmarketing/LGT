@@ -167,7 +167,7 @@
       render();
     });
   }
-  fetch('data.json').then(function(r){return r.json()}).then(function(d){
+  fetch('data-v2.json').then(function(r){return r.json()}).then(function(d){
     DATA=d;
     var want=new URLSearchParams(location.search).get('open');
     readURL(); fill(); bind(); render();
