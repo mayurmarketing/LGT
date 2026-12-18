@@ -120,3 +120,31 @@ input,select{font:inherit}
   .hero{padding-top:44px}
   .card{padding:22px 0}
 }
+
+/* episode pages */
+.ep{max-width:680px;margin:0 auto;padding:0 var(--pad) 90px}
+.ep-head{padding:40px 0 0;margin-bottom:34px}
+.ep .back{margin-bottom:26px}
+.ep-kicker{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.ep h1{font-size:clamp(2rem,6.6vw,2.9rem);line-height:1.1;margin-bottom:20px;color:var(--ink)}
+.ep .who{font-size:1rem;color:var(--muted);line-height:1.6;max-width:56ch}
+.ep .who b{color:var(--ink);font-weight:600}
+.ep .meta{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-size:.8rem;color:var(--faint);display:flex;gap:16px;flex-wrap:wrap}
+.ep .meta a{color:var(--muted);border-bottom:1px solid var(--line-2)}
+.ep .meta a:hover{color:var(--accent);border-color:var(--accent)}
+.sec{margin:44px 0 0}
+.sec h2{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:16px}
+.ep p{font-size:1.04rem;line-height:1.72;color:var(--ink-2);margin-bottom:18px;max-width:64ch}
+.ep p b{color:var(--ink);font-weight:600}
+.ep ul{margin:0;padding:0;list-style:none}
+.ep ul li{position:relative;padding-left:22px;margin-bottom:14px;font-size:1.01rem;line-height:1.6;color:var(--ink-2);max-width:62ch}
+.ep ul li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.ep .tac{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:20px 20px 18px;margin-bottom:12px}
+.ep .tac .tt{font-size:1rem;line-height:1.5;color:var(--ink);margin:0}
+.ep .tac .tr{margin:10px 0 0;font-size:.94rem;color:var(--muted);line-height:1.55;max-width:none}
+.ep .tac .tr b{color:var(--ink);font-weight:600}
+.ep .tac .tp{margin:12px 0 0;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:700}
+.ep blockquote{margin:0 0 22px;padding:0 0 0 20px;border-left:2px solid var(--accent);font-size:1.1rem;line-height:1.6;color:var(--ink);font-family:Georgia,"Iowan Old Style",Palatino,serif;font-style:italic;max-width:56ch}
+.ep blockquote cite{display:block;margin-top:10px;font-size:.68rem;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.ep .note{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);font-size:.82rem;color:var(--faint);line-height:1.6}
+.ep .note a{color:var(--muted);border-bottom:1px solid var(--line-2)}
