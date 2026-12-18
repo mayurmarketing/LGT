@@ -37,13 +37,15 @@
   }
   function card(e){
     var html='<article class="card">';
-    html+='<div class="card-top"><h2>'+esc(e.company)+'</h2>';
+    var name=e.page?'<a href="'+esc(e.page)+'">'+esc(e.company)+'</a>':esc(e.company);
+    html+='<div class="card-top"><h2>'+name+'</h2>';
     html+='<span class="chip stage">'+esc(e.stage_label)+'</span>';
     html+='<span class="chip type">'+esc(e.type)+'</span></div>';
     html+='<p class="tac">'+esc(e.tactic)+'</p>';
     if(e.result) html+='<p class="res">'+hi(e.result)+'</p>';
     html+='<p class="who">'+esc(e.person)+', '+esc(e.role)+'</p>';
     html+='<a class="src" href="'+esc(e.source_url)+'" target="_blank" rel="noopener">'+esc(e.episode)+' &middot; '+esc(e.date)+'</a>';
+    if(e.page) html+='<a class="src" href="'+esc(e.page)+'" style="margin-left:14px">Read the episode page &rarr;</a>';
     html+='</article>';
     return html;
   }

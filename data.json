@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-18",
- "count": 72,
+ "count": 74,
  "episodes": 65,
  "companies": 62,
  "types": [
@@ -27,7 +27,8 @@
    "result": "Activation target of 5-15% of signups.",
    "source_url": "https://www.youtube.com/watch?v=dLku0AiGPVA",
    "episode": "Mastering onboarding | Lauryn Isford (Head of Growth at Airtable)",
-   "date": "2023-02-12"
+   "date": "2023-02-12",
+   "page": ""
   },
   {
    "company": "Airtable",
@@ -40,7 +41,8 @@
    "result": "",
    "source_url": "https://www.youtube.com/watch?v=0P8LMyeYl1U",
    "episode": "Lessons from Airtable’s unconventional growth strategy | Zoelle Egner",
-   "date": "2023-01-29"
+   "date": "2023-01-29",
+   "page": ""
   },
   {
    "company": "Anchor",
@@ -53,7 +55,8 @@
    "result": "",
    "source_url": "https://www.youtube.com/watch?v=1gXNOJEWajU",
    "episode": "Building Anchor, selling to Spotify, and lessons learned | Maya Prohovnik (Head",
-   "date": "2023-09-28"
+   "date": "2023-09-28",
+   "page": ""
   },
   {
    "company": "Calendly",
@@ -66,7 +69,8 @@
    "result": "Every dollar of ARR came from the self-serve channel when she joined.",
    "source_url": "https://www.youtube.com/watch?v=-tUIGpgmsZw",
    "episode": "Behind the scenes of Calendly’s rapid growth | Annie Pearl (CPO)",
-   "date": "2023-02-26"
+   "date": "2023-02-26",
+   "page": ""
   },
   {
    "company": "Chess.com",
@@ -79,7 +83,8 @@
    "result": "Game reviews up 25%, subscriptions up 20%.",
    "source_url": "https://www.youtube.com/watch?v=2BKmNmnEj9w",
    "episode": "Finding hidden growth opportunities in your product | Albert Cheng (Duolingo,",
-   "date": "2025-10-05"
+   "date": "2025-10-05",
+   "page": ""
   },
   {
    "company": "Deel",
@@ -92,7 +97,8 @@
    "result": "That channel was about 15% of the funnel early on; ARR went from under $1M to $295M in about three years.",
    "source_url": "https://www.youtube.com/watch?v=C1_sM0_ds2c",
    "episode": "An inside look at Deel’s unprecedented growth | Meltem Kuran Berkowitz (Head",
-   "date": "2023-08-27"
+   "date": "2023-08-27",
+   "page": ""
   },
   {
    "company": "Duolingo",
@@ -105,7 +111,8 @@
    "result": "More than 50% of their A/B tests did not work.",
    "source_url": "https://www.youtube.com/watch?v=sWClFYdbkRA",
    "episode": "Scaling Duolingo, embracing failure, and insight into Latin America’s tech",
-   "date": "2023-10-19"
+   "date": "2023-10-19",
+   "page": ""
   },
   {
    "company": "Duolingo",
@@ -118,7 +125,8 @@
    "result": "A \"massive win\" from one copy change, found inside 600+ streak experiments.",
    "source_url": "https://www.youtube.com/watch?v=_CCwoQZH5hI",
    "episode": "Behind the product: Duolingo streaks | Jackson Shuttleworth (Group PM, Retention",
-   "date": "2024-12-15"
+   "date": "2024-12-15",
+   "page": ""
   },
   {
    "company": "Etsy",
@@ -131,7 +139,8 @@
    "result": "",
    "source_url": "https://www.youtube.com/watch?v=n4hRs2FsRug",
    "episode": "Inside Etsy’s product, growth, and marketplace evolution | Tim Holley (VP of",
-   "date": "2023-09-03"
+   "date": "2023-09-03",
+   "page": ""
   },
   {
    "company": "Grammarly",
@@ -144,7 +153,8 @@
    "result": "Over 90% of users are on the free tier.",
    "source_url": "https://www.youtube.com/watch?v=2BKmNmnEj9w",
    "episode": "Finding hidden growth opportunities in your product | Albert Cheng (Duolingo,",
-   "date": "2025-10-05"
+   "date": "2025-10-05",
+   "page": ""
   },
   {
    "company": "Instacart",
@@ -157,7 +167,8 @@
    "result": "90% of grocery trips repeat the same items.",
    "source_url": "https://www.youtube.com/watch?v=Ub9UkWByFIQ",
    "episode": "Unorthodox frameworks for growing your product, career, and impact | Bangaly",
-   "date": "2024-05-26"
+   "date": "2024-05-26",
+   "page": ""
   },
   {
    "company": "Linear",
@@ -170,7 +181,8 @@
    "result": "",
    "source_url": "https://www.youtube.com/watch?v=nTr21kgCFF4",
    "episode": "Linear’s secret to building beloved B2B products | Nan Yu (Head of Product)",
-   "date": "2025-01-30"
+   "date": "2025-01-30",
+   "page": ""
   },
   {
    "company": "Lookout",
@@ -183,7 +195,8 @@
    "result": "Only 7% said very disappointed, and that 7% is what moved Lookout from a bundle of phone utilities to antivirus.",
    "source_url": "https://www.youtube.com/watch?v=VjJ6xcv7e8s",
    "episode": "The original growth hacker reveals his secrets | Sean Ellis (author of “Hacking",
-   "date": "2024-09-05"
+   "date": "2024-09-05",
+   "page": ""
   },
   {
    "company": "Lovable",
@@ -196,7 +209,8 @@
    "result": "$10M ARR in 60 days with a team of 15.",
    "source_url": "https://www.youtube.com/watch?v=DZtGxNs9AVg",
    "episode": "Building Lovable: $10M ARR in 60 days with 15 people | Anton Osika (CEO and",
-   "date": "2025-03-09"
+   "date": "2025-03-09",
+   "page": ""
   },
   {
    "company": "Meta",
@@ -209,7 +223,8 @@
    "result": "The 2009 instrumentation showed 20% of users were never confirming their email.",
    "source_url": "https://www.youtube.com/watch?v=sTYuKgzZoL8",
    "episode": "Meta’s head of product on working with Mark Zuckerberg, early growth tactics,",
-   "date": "2024-10-27"
+   "date": "2024-10-27",
+   "page": ""
   },
   {
    "company": "Notion",
@@ -222,7 +237,8 @@
    "result": "Ambassadors built businesses \"close to a million dollars\" around Notion.",
    "source_url": "https://www.youtube.com/watch?v=bY5KC9Gguz8",
    "episode": "How Notion leveraged community to build a $10B business | Camille Ricketts",
-   "date": "2022-12-11"
+   "date": "2022-12-11",
+   "page": ""
   },
   {
    "company": "Patreon",
@@ -235,7 +251,8 @@
    "result": "First and second month creator revenue up 25%, which lifted platform LTV.",
    "source_url": "https://www.youtube.com/watch?v=wP8YyWH524A",
    "episode": "How to build a high-performing growth team | Adam Fishman (Patreon, Lyft, Imperfect",
-   "date": "2022-10-13"
+   "date": "2022-10-13",
+   "page": ""
   },
   {
    "company": "Product-market fit levels",
@@ -248,7 +265,8 @@
    "result": "Level one is five satisfied customers; level two is 25, with demand that repeats.",
    "source_url": "https://www.youtube.com/watch?v=yc1Uwhfxacs",
    "episode": "A framework for finding product-market fit | Todd Jackson (First Round Capital)",
-   "date": "2024-04-11"
+   "date": "2024-04-11",
+   "page": ""
   },
   {
    "company": "Sean Ellis (PMF method)",
@@ -261,7 +279,8 @@
    "result": "40% is the threshold he uses to call it fit; below that, keep changing the product.",
    "source_url": "https://www.youtube.com/watch?v=VjJ6xcv7e8s",
    "episode": "The original growth hacker reveals his secrets | Sean Ellis (author of “Hacking",
-   "date": "2024-09-05"
+   "date": "2024-09-05",
+   "page": ""
   },
   {
    "company": "Snyk",
@@ -274,7 +293,8 @@
    "result": "",
    "source_url": "https://www.youtube.com/watch?v=21sFTZzIfUk",
    "episode": "How Snyk built a product-led growth juggernaut | Ben Williams (VP of Product",
-   "date": "2022-11-06"
+   "date": "2022-11-06",
+   "page": ""
   },
   {
    "company": "StackBlitz (Bolt)",
@@ -287,7 +307,8 @@
    "result": "Bolt went from $0 to $20M ARR in two months and past $30M by month four.",
    "source_url": "https://www.youtube.com/watch?v=L22DtAHLmzs",
    "episode": "Inside Bolt: From near-death to one of the fastest-growing products in history",
-   "date": "2025-03-13"
+   "date": "2025-03-13",
+   "page": ""
   },
   {
    "company": "Superhuman",
@@ -300,7 +321,22 @@
    "result": "They made money on every onboarding, and Rahul says the approach beats industry benchmarks on engagement, retention, PMF score and NPS.",
    "source_url": "https://www.youtube.com/watch?v=0igjSRZyX-w",
    "episode": "Superhuman's secret to success | Rahul Vohra (CEO and founder)",
-   "date": "2025-03-23"
+   "date": "2025-03-23",
+   "page": "episode-superhuman.html"
+  },
+  {
+   "company": "Superhuman",
+   "person": "Rahul Vohra",
+   "role": "CEO and founder",
+   "stage": "0-1",
+   "stage_label": "0 to 1",
+   "type": "activation",
+   "tactic": "Run the disappointment survey, then build only for the people who say they would be very disappointed, and ignore the ones who would not.",
+   "result": "40% very disappointed is the line between companies that grow and companies that struggle; the roadmap comes from what holds the somewhat disappointed back.",
+   "source_url": "https://www.youtube.com/watch?v=0igjSRZyX-w",
+   "episode": "Superhuman's secret to success | Rahul Vohra (CEO and founder)",
+   "date": "2025-03-23",
+   "page": "episode-superhuman.html"
   },
   {
    "company": "tbh / Gas",
@@ -313,7 +349,8 @@
    "result": "About 65% of users grant contact access on the permission screen, so the graph is there to be used.",
    "source_url": "https://www.youtube.com/watch?v=4PhfAbRQpbI",
    "episode": "Driving alignment within teams, work-life balance, and the changing PM landscape",
-   "date": "2023-04-06"
+   "date": "2023-04-06",
+   "page": ""
   },
   {
    "company": "tbh / Gas",
@@ -326,7 +363,8 @@
    "result": "He announced hitting number one in the App Store on Twitter while he still expected the app to die.",
    "source_url": "https://www.youtube.com/watch?v=4PhfAbRQpbI",
    "episode": "Driving alignment within teams, work-life balance, and the changing PM landscape",
-   "date": "2023-04-06"
+   "date": "2023-04-06",
+   "page": ""
   },
   {
    "company": "Wise",
@@ -339,7 +377,8 @@
    "result": "Word of mouth is about half of growth, and he models that moving NPS from 30 to 50 raises the viral coefficient.",
    "source_url": "https://www.youtube.com/watch?v=xZifSLGOrrw",
    "episode": "How to drive word of mouth | Nilan Peiris (CPO of Wise)",
-   "date": "2023-09-24"
+   "date": "2023-09-24",
+   "page": ""
   },
   {
    "company": "Agency work for Uber and others",
@@ -352,7 +391,8 @@
    "result": "",
    "source_url": "https://www.youtube.com/watch?v=rG4zxf0CAv0",
    "episode": "The crazy story of landing Uber as a client | Jonathan Becker (Thrive Digital)",
-   "date": "2023-05-12"
+   "date": "2023-05-12",
+   "page": ""
   },
   {
    "company": "AI pricing",
@@ -365,7 +405,8 @@
    "result": "He says hybrid pricing is now the most common model in AI, not flat seats and not pure usage.",
    "source_url": "https://www.youtube.com/watch?v=NR85H55eYkM",
    "episode": "Pricing your AI product: Lessons from 400+ companies and 50 unicorns | Madhavan",
-   "date": "2025-07-27"
+   "date": "2025-07-27",
+   "page": ""
   },
   {
    "company": "Autobooks",
@@ -378,7 +419,8 @@
    "result": "Website conversion up 89%, trial-to-paid up 40% without touching the post-signup experience, North Star usage up 300%.",
    "source_url": "https://www.youtube.com/watch?v=0FgZ1VVxEBo",
    "episode": "Customer-led growth | Georgiana Laudi (Forget The Funnel)",
-   "date": "2022-09-29"
+   "date": "2022-09-29",
+   "page": ""
   },
   {
    "company": "Canva",
@@ -391,7 +433,8 @@
    "result": "Launched the first subscription about three years in; subscription revenue overtook image payments.",
    "source_url": "https://www.youtube.com/watch?v=wgrJNHlYUA8",
    "episode": "Inside Canva: Coaches not managers, giving away your Legos, and embracing",
-   "date": "2024-06-02"
+   "date": "2024-06-02",
+   "page": ""
   },
   {
    "company": "Canva",
@@ -404,7 +447,8 @@
    "result": "The education product is used by 100 million people a month, and Canva gives away $1.5 billion of product a year.",
    "source_url": "https://www.youtube.com/watch?v=-LywX3T5Scc",
    "episode": "She turned 100+ rejections into a $42B company | Melanie Perkins",
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "page": ""
   },
   {
    "company": "Channel strategy",
@@ -417,7 +461,8 @@
    "result": "He argues that assuming a new channel will fix the problem is the most common growth mistake.",
    "source_url": "https://www.youtube.com/watch?v=-PDsvl2WCZU",
    "episode": "When to invest in new acquisition channels | Adam Grenier (Uber, MasterClass)",
-   "date": "2022-09-15"
+   "date": "2022-09-15",
+   "page": ""
   },
   {
    "company": "Cursor",
@@ -430,7 +475,8 @@
    "result": "$0 to $100M ARR in about a year and a half.",
    "source_url": "https://www.youtube.com/watch?v=En5cSXgGvZM",
    "episode": "The rise of Cursor: The $300M ARR AI tool that engineers can’t stop using",
-   "date": "2025-05-01"
+   "date": "2025-05-01",
+   "page": ""
   },
   {
    "company": "DoorDash",
@@ -443,7 +489,8 @@
    "result": "A healthy mix is 40-50% organic; 90% paid means the music is going to stop.",
    "source_url": "https://www.youtube.com/watch?v=gokul-rajaram",
    "episode": "Gokul Rajaram on designing your product development process, when and how to hire your first PM, a playbook for hiring leaders, getting ahead in your career, how to get started angel investing, and more",
-   "date": "2022-01-01"
+   "date": "2022-01-01",
+   "page": ""
   },
   {
    "company": "Dropbox",
@@ -456,7 +503,8 @@
    "result": "Over 50% of acquisition comes through sharing.",
    "source_url": "https://www.youtube.com/watch?v=IHwS2By9UKM",
    "episode": "10 growth tactics that never work | Elena Verna (Amplitude, Miro, Dropbox,",
-   "date": "2025-01-19"
+   "date": "2025-01-19",
+   "page": ""
   },
   {
    "company": "Facebook",
@@ -469,7 +517,8 @@
    "result": "The unit listed eight people you obviously know, and it became one of the biggest growth surfaces.",
    "source_url": "https://www.youtube.com/watch?v=zKP2HrMc23s",
    "episode": "Building Substack | Sachin Monga (Substack, Facebook)",
-   "date": "2022-10-30"
+   "date": "2022-10-30",
+   "page": ""
   },
   {
    "company": "Facebook / Lyft / Reddit",
@@ -482,7 +531,8 @@
    "result": "About 80% of energy on cannons, 20% on lead bullets.",
    "source_url": "https://www.youtube.com/watch?v=uMhBej6-Ey4",
    "episode": "Humanizing product development | Adriel Frederick (Reddit, Lyft, Facebook)",
-   "date": "2022-10-20"
+   "date": "2022-10-20",
+   "page": ""
   },
   {
    "company": "Figma",
@@ -495,7 +545,8 @@
    "result": "No sales team for the first three years; all revenue self-serve.",
    "source_url": "https://www.youtube.com/watch?v=UmirRfy-gzA",
    "episode": "An inside look at Figma’s unique GTM motion | Claire Butler (first GTM hire)",
-   "date": "2023-09-07"
+   "date": "2023-09-07",
+   "page": ""
   },
   {
    "company": "Gamma",
@@ -508,7 +559,8 @@
    "result": "Over 50% of new signups from word of mouth, 90% of influencer reach from under 10% of creators, $100M ARR in about two years.",
    "source_url": "https://www.youtube.com/watch?v=3H0ngGU5pbM",
    "episode": "“Dumbest idea I’ve heard” to $100M ARR: Inside the rise of Gamma | Grant Lee",
-   "date": "2025-11-13"
+   "date": "2025-11-13",
+   "page": ""
   },
   {
    "company": "Gojek",
@@ -521,7 +573,8 @@
    "result": "60% week-one retention for free products and 20-30% for paid; Gojek ran 60-70% early on.",
    "source_url": "https://www.youtube.com/watch?v=lYaiyi2ZX6Q",
    "episode": "How to scrappily hire for, measure, and unlock growth | Crystal Widjaja, Gojek",
-   "date": "2022-07-31"
+   "date": "2022-07-31",
+   "page": ""
   },
   {
    "company": "Grammarly",
@@ -534,7 +587,8 @@
    "result": "5%+ free-to-paid, with LTV of $120-130 a year for the prosumer buyer.",
    "source_url": "https://www.youtube.com/watch?v=8-iN7sweFBM",
    "episode": "How to grow a subscription business | Yuriy Timen (Grammarly, Canva, Airtable)",
-   "date": "2022-09-01"
+   "date": "2022-09-01",
+   "page": ""
   },
   {
    "company": "Growth org design",
@@ -547,7 +601,8 @@
    "result": "Some companies do not create a growth team until they are $100-200M in ARR.",
    "source_url": "https://www.youtube.com/watch?v=IHwS2By9UKM",
    "episode": "10 growth tactics that never work | Elena Verna (Amplitude, Miro, Dropbox,",
-   "date": "2025-01-19"
+   "date": "2025-01-19",
+   "page": ""
   },
   {
    "company": "Intercom",
@@ -560,7 +615,8 @@
    "result": "Gave away about $50M of ARR; Fin went from $1M to $12M ARR in its first year and was tracking to pass $100M within three quarters.",
    "source_url": "https://www.youtube.com/watch?v=0_opWSfmN8M",
    "episode": "How Intercom rose from the ashes by betting everything on AI | Eoghan McCabe",
-   "date": "2025-08-21"
+   "date": "2025-08-21",
+   "page": ""
   },
   {
    "company": "Lovable",
@@ -573,7 +629,8 @@
    "result": "Influencer marketing is 10x bigger than paid social; $200M ARR in under a year.",
    "source_url": "https://www.youtube.com/watch?v=6qAB6aUMIeA",
    "episode": "The new AI growth playbook for 2026 | How Lovable hit $200M ARR in one year",
-   "date": "2025-12-18"
+   "date": "2025-12-18",
+   "page": ""
   },
   {
    "company": "Lovable",
@@ -586,7 +643,8 @@
    "result": "8M users had tried Lovable by the time it hit $200M ARR.",
    "source_url": "https://www.youtube.com/watch?v=6qAB6aUMIeA",
    "episode": "The new AI growth playbook for 2026 | How Lovable hit $200M ARR in one year",
-   "date": "2025-12-18"
+   "date": "2025-12-18",
+   "page": ""
   },
   {
    "company": "Platform choice",
@@ -599,7 +657,8 @@
    "result": "Android had about 70% of devices but only about 30% of the market.",
    "source_url": "https://www.youtube.com/watch?v=cX4cL6B-_aU",
    "episode": "Why ChatGPT will be the next big growth channel (and how to capitalize on it)",
-   "date": "2025-08-17"
+   "date": "2025-08-17",
+   "page": ""
   },
   {
    "company": "PR",
@@ -612,7 +671,8 @@
    "result": "The line she removes most: \"we have seen a 700% increase in organisations using our product\".",
    "source_url": "https://www.youtube.com/watch?v=jW9GzaaRPxk",
    "episode": "The ultimate guide to PR | Emilie Gerber (founder of Six Eastern)",
-   "date": "2024-03-21"
+   "date": "2024-03-21",
+   "page": ""
   },
   {
    "company": "ProfitWell",
@@ -625,7 +685,8 @@
    "result": "Freemium converts retain 10-20% better than trial or sales-led converts.",
    "source_url": "https://www.youtube.com/watch?v=FjLSCrSg5QY",
    "episode": "10 lessons on bootstrapping a $200m business | Patrick Campbell (ProfitWell)",
-   "date": "2023-02-19"
+   "date": "2023-02-19",
+   "page": ""
   },
   {
    "company": "Ramp",
@@ -638,7 +699,8 @@
    "result": "About 30% of growth experiments succeed.",
    "source_url": "https://www.youtube.com/watch?v=RcYCU5UAZOk",
    "episode": "Lessons from scaling Ramp | Sri Batchu (Ramp, Instacart, Opendoor)",
-   "date": "2023-06-25"
+   "date": "2023-06-25",
+   "page": ""
   },
   {
    "company": "Shopify",
@@ -651,7 +713,8 @@
    "result": "",
    "source_url": "https://www.youtube.com/watch?v=zNJyb3R_Pnc",
    "episode": "The ultimate guide to paid growth | Timothy Davis (Shopify)",
-   "date": "2024-07-28"
+   "date": "2024-07-28",
+   "page": ""
   },
   {
    "company": "Stripe",
@@ -664,7 +727,8 @@
    "result": "Ran outbound with four SDRs where peers would have thirty, and the agent was ready to start replacing them in six weeks.",
    "source_url": "https://www.youtube.com/watch?v=RmnWHz8HD74",
    "episode": "What world-class GTM looks like in 2026 | Jeanne DeWitt Grosser (Vercel, Stripe,",
-   "date": "2025-11-30"
+   "date": "2025-11-30",
+   "page": ""
   },
   {
    "company": "Substack",
@@ -677,7 +741,22 @@
    "result": "80% of his new signups came from Substack's network and recommendations.",
    "source_url": "https://www.youtube.com/watch?v=6XMUDEYf2OE",
    "episode": "How to sell your ideas and rise within your company | Casey Winters, Eventbrite",
-   "date": "2022-07-21"
+   "date": "2022-07-21",
+   "page": ""
+  },
+  {
+   "company": "Superhuman",
+   "person": "Rahul Vohra",
+   "role": "CEO and founder",
+   "stage": "1-10",
+   "stage_label": "1 to 10",
+   "type": "activation",
+   "tactic": "Fix positioning first, then test price with four Van Westendorp questions on your earliest users.",
+   "result": "Run on roughly the first 100 users, it produced a $30 a month price for a product category where everything else was free.",
+   "source_url": "https://www.youtube.com/watch?v=0igjSRZyX-w",
+   "episode": "Superhuman's secret to success | Rahul Vohra (CEO and founder)",
+   "date": "2025-03-23",
+   "page": "episode-superhuman.html"
   },
   {
    "company": "TytoCare",
@@ -690,7 +769,8 @@
    "result": "Conversion improved by 40% page over page.",
    "source_url": "https://www.youtube.com/watch?v=u53fplD_C30",
    "episode": "Using behavioral science to improve your product | Kristen Berman (Irrational",
-   "date": "2022-10-02"
+   "date": "2022-10-02",
+   "page": ""
   },
   {
    "company": "Uber (uberPOOL)",
@@ -703,7 +783,8 @@
    "result": "",
    "source_url": "https://www.youtube.com/watch?v=sRukk520Fds",
    "episode": "Lessons from scaling Uber and Opendoor | Brian Tolkin (Head of Product at Opendoor,",
-   "date": "2024-08-04"
+   "date": "2024-08-04",
+   "page": ""
   },
   {
    "company": "Windsurf",
@@ -716,7 +797,8 @@
    "result": "Over 1M developers using it.",
    "source_url": "https://www.youtube.com/watch?v=5Z0RCxDZdrE",
    "episode": "Building a magical AI code editor used by over 1m developers in 4 months:",
-   "date": "2025-04-20"
+   "date": "2025-04-20",
+   "page": ""
   },
   {
    "company": "Zuora",
@@ -729,7 +811,8 @@
    "result": "About 80% of Zuora's early content was not about Zuora at all.",
    "source_url": "https://www.youtube.com/watch?v=dkVJnaxDlXE",
    "episode": "The power of strategic narrative | Andy Raskin",
-   "date": "2023-05-28"
+   "date": "2023-05-28",
+   "page": ""
   },
   {
    "company": "Airbnb",
@@ -742,7 +825,8 @@
    "result": "Airbnb grew mostly on word of mouth despite low booking frequency.",
    "source_url": "https://www.youtube.com/watch?v=lQdogVBHMdA",
    "episode": "A founder’s guide to crisis management | Uri Levine (Waze co-founder, serial",
-   "date": "2025-02-16"
+   "date": "2025-02-16",
+   "page": ""
   },
   {
    "company": "Ancestry",
@@ -755,7 +839,8 @@
    "result": "Moving from testing 20% of ideas to 30% gives 50% more output.",
    "source_url": "https://www.youtube.com/watch?v=MajB5CQUKDA",
    "episode": "Succeeding as an introvert, building zero-to-one, and PM’ing your career like",
-   "date": "2024-08-22"
+   "date": "2024-08-22",
+   "page": ""
   },
   {
    "company": "Atlassian",
@@ -768,7 +853,8 @@
    "result": "Grew from $100M to $500M ARR with SEO as a core channel.",
    "source_url": "https://www.youtube.com/watch?v=Pm7QSWDIEUc",
    "episode": "How to achieve hypergrowth in your business and career | Carilu Dietrich (Atlassian)",
-   "date": "2023-04-30"
+   "date": "2023-04-30",
+   "page": ""
   },
   {
    "company": "Atlassian and others",
@@ -781,7 +867,8 @@
    "result": "He says 100% of product-led growth companies end up building a sales team, Atlassian included.",
    "source_url": "https://www.youtube.com/watch?v=RBbINB5HSHk",
    "episode": "Geoffrey Moore on finding your beachhead, crossing the chasm, and dominating",
-   "date": "2024-01-25"
+   "date": "2024-01-25",
+   "page": ""
   },
   {
    "company": "Confluent",
@@ -794,7 +881,8 @@
    "result": "A permanent global holdout outside the experiment platform.",
    "source_url": "https://www.youtube.com/watch?v=yVS1gTAQYSU",
    "episode": "Why great AI products are all about the data | Shaun Clowes (CPO at Confluent)",
-   "date": "2024-12-29"
+   "date": "2024-12-29",
+   "page": ""
   },
   {
    "company": "Duolingo",
@@ -807,7 +895,8 @@
    "result": "600+ experiments on streaks in four years, and 9M+ users with a one-year streak.",
    "source_url": "https://www.youtube.com/watch?v=_CCwoQZH5hI",
    "episode": "Behind the product: Duolingo streaks | Jackson Shuttleworth (Group PM, Retention",
-   "date": "2024-12-15"
+   "date": "2024-12-15",
+   "page": ""
   },
   {
    "company": "Enterprise sales",
@@ -820,7 +909,8 @@
    "result": "A $10K deal going to $15K is 50% growth; design partners rarely become the big contract.",
    "source_url": "https://www.youtube.com/watch?v=37fKFWdrMyA",
    "episode": "$1M to $10M: The enterprise sales playbook with Jen Abel",
-   "date": "2025-11-09"
+   "date": "2025-11-09",
+   "page": ""
   },
   {
    "company": "Etsy",
@@ -833,7 +923,8 @@
    "result": "100 million items listed, with pockets of shortage by subcategory rather than overall.",
    "source_url": "https://www.youtube.com/watch?v=n4hRs2FsRug",
    "episode": "Inside Etsy’s product, growth, and marketplace evolution | Tim Holley (VP of",
-   "date": "2023-09-03"
+   "date": "2023-09-03",
+   "page": ""
   },
   {
    "company": "Lean Startup",
@@ -846,7 +937,8 @@
    "result": "A launch with 0% signups is one data point, not proof the value prop is wrong.",
    "source_url": "https://www.youtube.com/watch?v=xzebbzIntFc",
    "episode": "Reflections on a movement | Eric Ries (creator of the Lean Startup methodology)",
-   "date": "2023-10-29"
+   "date": "2023-10-29",
+   "page": ""
   },
   {
    "company": "Microsoft / Airbnb",
@@ -859,7 +951,8 @@
    "result": "92% of experiments failed to improve the metric they targeted; 8% won. He argues that without testing, 70% of what you ship is hurting the business.",
    "source_url": "https://www.youtube.com/watch?v=hEzpiDuYFoE",
    "episode": "The ultimate guide to A/B testing | Ronny Kohavi (Airbnb, Microsoft, Amazon)",
-   "date": "2023-07-27"
+   "date": "2023-07-27",
+   "page": ""
   },
   {
    "company": "Netflix",
@@ -872,7 +965,8 @@
    "result": "He calls them \"two percenters\" and treats them as a retention trap.",
    "source_url": "https://www.youtube.com/watch?v=X-83gvgVaWc",
    "episode": "35 years of product design wisdom from Apple, Disney, Pinterest and beyond",
-   "date": "2025-06-12"
+   "date": "2025-06-12",
+   "page": ""
   },
   {
    "company": "Nubank",
@@ -885,7 +979,8 @@
    "result": "80% to 90% of Nubank's growth comes through word of mouth.",
    "source_url": "https://www.youtube.com/watch?v=8A7wXK2MncQ",
    "episode": "Be fundamentally different, not incrementally better | Jag Duggal (Nubank,",
-   "date": "2024-05-16"
+   "date": "2024-05-16",
+   "page": ""
   },
   {
    "company": "Pinterest / TikTok",
@@ -898,7 +993,8 @@
    "result": "TikTok spent more than $1B on marketing, but only after it fixed the first two levels.",
    "source_url": "https://www.youtube.com/watch?v=H9g4pzcz6Tk",
    "episode": "The hierarchy of engagement | Sarah Tavel (Benchmark, Greylock, Pinterest)",
-   "date": "2023-12-27"
+   "date": "2023-12-27",
+   "page": ""
   },
   {
    "company": "Pricing (portfolio data)",
@@ -911,7 +1007,8 @@
    "result": "About half of companies that changed pricing saw at least a 25% ARR increase.",
    "source_url": "https://www.youtube.com/watch?v=xvQadImf568",
    "episode": "How to price your product | Naomi Ionita (Menlo Ventures)",
-   "date": "2023-01-12"
+   "date": "2023-01-12",
+   "page": ""
   },
   {
    "company": "Shopify",
@@ -924,7 +1021,8 @@
    "result": "A standing 5% holdout on all changes, plus a 50/50 split for changes that only affect new merchants.",
    "source_url": "https://www.youtube.com/watch?v=LpbBzmXrzEY",
    "episode": "How to speak more confidently and persuasively | Matt Abrahams (professor,",
-   "date": "2024-03-31"
+   "date": "2024-03-31",
+   "page": ""
   },
   {
    "company": "Webflow",
@@ -937,7 +1035,8 @@
    "result": "1 in 20 landing pages drives about 85% of traffic; 8% of Webflow signups now come from LLMs.",
    "source_url": "https://www.youtube.com/watch?v=iT7kq-R3Gjc",
    "episode": "The ultimate guide to AEO: How to get ChatGPT to recommend your product |",
-   "date": "2025-09-14"
+   "date": "2025-09-14",
+   "page": ""
   },
   {
    "company": "Zapier",
@@ -950,7 +1049,8 @@
    "result": "",
    "source_url": "https://www.youtube.com/watch?v=Z71yGshPTwk",
    "episode": "Rethinking SEO in the age of AI | Eli Schwartz (SEO advisor, author)",
-   "date": "2024-09-19"
+   "date": "2024-09-19",
+   "page": ""
   }
  ]
 }

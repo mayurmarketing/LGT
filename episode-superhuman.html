@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12100e">
+<title>Superhuman: concierge onboarding and the PMF engine — Lenny's tactics</title>
+<meta name="description" content="How Superhuman onboarded every new user one-to-one, measured product-market fit with the disappointment question, and priced a $30 a month email client.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2312100e%27/%3E%3Cpath d=%27M14 44V20h6v18h12v6z%27 fill=%27%23e2683f%27/%3E%3Cpath d=%27M38 44V20h6l6 12 6-12h6v24h-6V31l-6 11-6-11v13z%27 fill=%27%23f2ebe0%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css">
+<style>
+  .ep{max-width:680px;margin:0 auto;padding:0 var(--pad) 70px}
+  .back{display:inline-block;margin:22px 0 0;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+  .back:hover{color:var(--accent)}
+  .ep-head{padding:26px 0 6px;border-bottom:1px solid var(--line);margin-bottom:30px}
+  .ep-kicker{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .ep h1{font-size:clamp(1.7rem,6.4vw,2.3rem);line-height:1.1;letter-spacing:-.03em;margin-bottom:14px}
+  .ep .who{font-size:.95rem;color:var(--muted);line-height:1.55}
+  .ep .who b{color:var(--ink);font-weight:600}
+  .ep .meta{margin-top:14px;font-size:.78rem;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap}
+  .ep .meta a{color:#8aa9d6;border-bottom:1px solid color-mix(in srgb,#8aa9d6 35%,transparent)}
+  .sec{margin:34px 0 0}
+  .sec h2{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:12px}
+  .ep p{font-size:1rem;line-height:1.62;color:#e7dfd4;margin-bottom:15px}
+  .ep p b{color:var(--ink)}
+  .ep ul{margin:0 0 0 0;padding:0;list-style:none}
+  .ep ul li{position:relative;padding-left:20px;margin-bottom:12px;font-size:.98rem;line-height:1.55;color:#e7dfd4}
+  .ep ul li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--accent);opacity:.8}
+  .tac{background:var(--ground-2);border:1px solid var(--line);border-radius:14px;padding:15px 16px;margin-bottom:10px}
+  .tac .tt{font-size:.98rem;line-height:1.45;color:var(--ink)}
+  .tac .tr{margin-top:8px;font-size:.9rem;color:var(--muted);line-height:1.45}
+  .tac .tr b{color:var(--good);font-weight:600}
+  .tac .tp{margin-top:8px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  blockquote{margin:0 0 16px;padding:2px 0 2px 16px;border-left:2px solid var(--accent);font-size:1.02rem;line-height:1.55;color:var(--ink);font-style:italic}
+  blockquote cite{display:block;margin-top:8px;font-size:.76rem;font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .note{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:.78rem;color:#6f665c;line-height:1.5}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">Lenny&rsquo;s <span>Tactics</span></div>
+  <div class="spacer"></div>
+  <a class="counter" href="index.html">All episodes</a>
+</header>
+<main class="ep">
+  <a class="back" href="index.html">&larr; Every tactic</a>
+
+  <div class="ep-head">
+    <div class="ep-kicker">
+      <span class="chip stage">0 to 1</span>
+      <span class="chip type">activation</span>
+      <span class="chip type">positioning</span>
+    </div>
+    <h1>Superhuman: the email client that refused to let you sign up alone</h1>
+    <p class="who"><b>Rahul Vohra</b>, CEO and founder of Superhuman. Previously founded Rapportive, the first Gmail extension to reach millions of users, sold to LinkedIn in 2012.</p>
+    <div class="meta">
+      <span>23 March 2025</span>
+      <a href="https://www.youtube.com/watch?v=0igjSRZyX-w" target="_blank" rel="noopener">Listen to the episode</a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>What Superhuman was doing then</h2>
+    <p>Superhuman sells an email client for <b>$30 a month</b> in a world where email clients are free. The bet was that a certain kind of person, someone who lives in their inbox and bills by the hour, would pay for speed if the product was fast enough to be worth it. It was invite-only for a long stretch, which meant every new user arrived one at a time and could be handled one at a time.</p>
+    <p>That constraint is the whole story. Rather than open the doors and hope the product explained itself, Rahul's team took each new user through a live onboarding call with a human. It was slow, it did not scale, and it is the reason the rest of this page exists.</p>
+  </div>
+
+  <div class="sec">
+    <h2>What Rahul actually said</h2>
+    <p>The onboarding was not a growth experiment bolted onto the product. It was the product's front door, and there was no other way in. In his words, <b>you could not use Superhuman unless you went through the onboarding experience</b>. A person sat with you, set the thing up, moved your habits across, and answered the questions a $30 email client has to answer before anyone keeps it.</p>
+    <p>Two details make this more interesting than the usual "do things that don't scale" advice. The first is that it was not a subsidy: <b>they always made money doing onboarding</b>. The call was priced into the business, so every new user was profitable on day one, and the company was never buying growth it could not afford. The second is the size of it. At its peak this was not a founding-team ritual. <b>About 20 people were doing manual onboarding calls</b>, which is enough to make it an operating function rather than a founder's hobby.</p>
+    <p>What did it buy them? Rahul points at the metrics rather than the anecdotes: engagement, retention, product-market fit score, NPS and virality all sat above the benchmarks for the category, and the early cohort turned into the kind of users who tell other people about the product unprompted. He is explicit that the mechanism behind that is not a viral feature. Viral mechanics have a lifetime viral factor and they asymptote; the address-book import that made LinkedIn famous had a lifetime factor of about 0.4, which he calls good, and 0.7 is the ceiling of incredible. What compounds instead is the thing you cannot instrument: one user spontaneously telling another.</p>
+    <p>The same discipline shows up in how they measured whether the product was working at all. Rahul walks through the single question that Sean Ellis benchmarked: how would you feel if you could no longer use this product, very disappointed, somewhat disappointed, or not disappointed. Above <b>40% very disappointed</b>, companies tend to grow; below it, they tend to struggle. His instruction is to then deliberately not act on most of the feedback. The "not disappointed" group are a lost cause and will pull the product somewhere useless. The "very disappointed" group already love it. The work is in the somewhat disappointed, split by whether the main benefit of the product actually resonates for them, and then in the list of things that are holding that subsegment back. That list becomes the roadmap.</p>
+    <p>Pricing got the same treatment. Before touching price they fixed positioning, then ran a Van Westendorp price sensitivity survey on roughly their first hundred users, asking four questions: at what price is this so expensive you would not buy it, so cheap you would doubt it, expensive but still worth considering, and a bargain. That is how a free category got a $30 price.</p>
+    <p>And then they stopped. Rahul's reason for ending concierge onboarding is the most useful part for anyone copying this. There will always be people who will not accept a one-on-one call, and at some point those people matter more than the ones who will. Building self-serve was terrifying, he says, because the company's entire DNA was built around the call. Today almost every new customer self-serves. The tactic had a season, and they knew what would end it.</p>
+  </div>
+
+  <div class="sec">
+    <h2>Key lessons</h2>
+    <ul>
+      <li>Concierge onboarding is a product decision, not a growth hack. If the front door is a human, the product feels like a service, and people pay for that.</li>
+      <li>Make the unscalable thing pay for itself. Onboarding was profitable per user, which is why they could run it for years instead of months.</li>
+      <li>Measure fit with one question, then act on a segment rather than the average: build for the very disappointed, ignore the not disappointed, mine the somewhat disappointed.</li>
+      <li>Positioning comes before pricing. Fix what you are, then ask your earliest users four price questions.</li>
+      <li>Viral mechanics asymptote. Word of mouth is the only channel that compounds, and you earn it by being worth talking about.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>The tactics, with the numbers</h2>
+    <div class="tac">
+      <p class="tt">Make every new user complete a one-on-one onboarding call with a human before they can use the product at all.</p>
+      <p class="tr">About <b>20 people</b> doing calls at peak. They made money on every onboarding, and Rahul says the approach beats industry benchmarks on engagement, retention, PMF score and NPS.</p>
+      <p class="tp">Activation · 0 to 1</p>
+    </div>
+    <div class="tac">
+      <p class="tt">Run the disappointment survey, then build only for the people who say they would be very disappointed.</p>
+      <p class="tr"><b>40%</b> very disappointed is the line between companies that grow and companies that struggle. The roadmap comes from what holds the somewhat disappointed back.</p>
+      <p class="tp">Positioning · 0 to 1</p>
+    </div>
+    <div class="tac">
+      <p class="tt">Fix positioning, then test price with four Van Westendorp questions on your earliest users.</p>
+      <p class="tr">Run on roughly the first <b>100 users</b>, it produced a <b>$30 a month</b> price for a product category where everything else was free.</p>
+      <p class="tp">Pricing · 1 to 10</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Worth quoting</h2>
+    <blockquote>You couldn&rsquo;t use Superhuman unless you went through the onboarding experience.<cite>Rahul Vohra</cite></blockquote>
+    <blockquote>We always made money doing onboarding.<cite>Rahul Vohra</cite></blockquote>
+    <blockquote>Before you figure out pricing, you must first figure out positioning.<cite>Rahul Vohra</cite></blockquote>
+  </div>
+
+  <p class="note">Summary written from the episode transcript. Numbers and quotes are the guest's own, taken from the recording. Full episode: <a href="https://www.youtube.com/watch?v=0igjSRZyX-w" target="_blank" rel="noopener" style="color:#8aa9d6">Superhuman's secret to success</a>, Lenny's Podcast, 23 March 2025.</p>
+</main>
+</body>
+</html>
