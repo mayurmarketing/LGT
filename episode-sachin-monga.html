@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Substack: one in three subscriptions comes from writers | Lenny's tactics</title>
+<meta name="description" content="How Substack's recommendations feature, where writers pick who to recommend, came to drive one in three new subscriptions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23ffffff%27/%3E%3Cpath d=%27M14 44V20h6v18h12v6z%27 fill=%27%23b8492a%27/%3E%3Cpath d=%27M38 44V20h6l6 12 6-12h6v24h-6V31l-6 11-6-11v13z%27 fill=%27%23111111%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css?v=4">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Lenny&rsquo;s <span>Tactics</span></div>
+  <div class="spacer"></div>
+  <a class="counter" href="index.html">All episodes</a>
+</header>
+<main class="ep">
+  <a class="btn quiet back" href="index.html"><span class="arw">&larr;</span> All tactics</a>
+
+  <div class="ep-head">
+    <div class="ep-kicker"><span class="chip stage">1 to 10</span><span class="chip type">referral</span><span class="chip type">product-led</span></div>
+    <h1 class="serif">Substack let writers choose who to recommend, and one in three new subscriptions now comes from that network</h1>
+    <p class="who"><b>Sachin Monga</b>, Head of Product at Substack, which he joined through the acquisition of his company Cocoon. Previously spent seven years at Facebook on growth, platform, ads and sharing.</p>
+    <div class="meta">
+      <span>30 October 2022</span>
+      <a href="https://www.youtube.com/watch?v=zKP2HrMc23s" target="_blank" rel="noopener">Listen to the episode</a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>What Substack was doing then</h2>
+    <p>Substack began as a single-player tool: software for writers to publish and charge for a newsletter. By the time Monga joined, roughly 15 engineers and a handful of designers had built the writing side and the payment side, and there was no product management function at all. The company was in the middle of a one-time transition into a product-driven company, with its first full-stack product teams and a founder, Chris Best, who had been thinking about the vision for five years.</p>
+    <p>The strategic problem was demand. Writers brought their own audiences, so supply created most of the growth, but a writer with no existing following had no path in. The obvious fix, an algorithmic recommendation unit in the feed or the email, would have put Substack between a writer and their readers. The company had a principle against exactly that, which is what made the feature they shipped unusual.</p>
+  </div>
+
+  <div class="sec">
+    <h2>What Sachin actually said</h2>
+    <p>The insight came from watching organic behaviour rather than from a strategy deck. Readers were already finding other Substacks through the original writer: guest posts, and the comments section, where clicking a commenter's profile showed the other newsletters that person read. That discovery was personalized and writer-curated, and it happened without anyone building it. Meanwhile the supply side kept growing, which meant the raw material for cross-pollination was already there, sitting in flows that nobody had designed for it. The question was whether it could be made deliberate.</p>
+    <p>The obvious product would have been a version of People You May Know, the Facebook unit Monga worked near in 2011 that drove a non-trivial share of early Facebook growth by showing you people you obviously knew. Substack could have inserted a recommendation module at the bottom of a post or into the email. They rejected it on principle: the writer who owns that space would no longer control what their readers see, and a reader who signed up for one newsletter would start seeing unrelated ones.</p>
+    <p>So they went the other way. If the goal is maximum writer control, the simplest version is to ask the writer who they recommend and put the answer in the subscribe flow. Chris Best was skeptical for a concrete reason: it required writers to opt in, to pick good people, and to be surfaced somewhere with enough traffic to matter, which is a lot of conditions for a feature to clear. They built it anyway, and it took off faster than they had modelled.</p>
+    <p>The mechanic created a second loop nobody planned for. When a writer recommends other writers, those writers get an email telling them who recommended them and roughly how many readers are being sent their way. That is a goodwill loop, and it pulls more writers into setting up their own recommendations. Monga's numbers: recommendations have driven millions of new subscriptions across tens of thousands of writers, and more than one in three new subscriptions across Substack now come from the network, with about one in ten paid.</p>
+    <p>The rollout is the other half of the tactic. Rather than shipping to everyone with a dashboard prompt, they called about ten writers, mocked up the flow, and talked through how it should work. That pilot became a standing piece of infrastructure called the Product Lab, an invite-only group of roughly a hundred writers who see features early. Monga says the thing they ship on day one is often meaningfully different from what they had in mind before that step, and that some features die there instead of shipping.</p>
+    <p>What the feature does not do is as interesting as what it does. Most subscriptions from recommendations arrive at the moment someone first subscribes to the recommending writer, which means the new reader has not built trust with that writer yet. The next phase is to treat recommendations as a social graph of goodwill and influence rather than a step in a flow, so a reader who has followed someone for years can be reached with that person's recommendation rather than only a first-time subscriber.</p>
+    <p>Structurally, Substack organizes its product teams around customers rather than surfaces: a writer team, a reader team, a growth team, plus a systems team with no PM. Monga's argument is that a writer team never finishes its job, while an app team or a podcast team is tied to a surface that may not exist in two years. The structure has held longer than he expected, and he attributes that to the teams being aimed at a timeless problem rather than at the current shape of the product.</p>
+    <p>The rest of the conversation is about operating inside a founder's vision. His first months were facilitation rather than decision-making: making sure the founder knew what every team was doing, and every team could model where he was coming from. They now book an hour at the start of the week and an hour at the end. His view on the role is that the process you build is obsolete as soon as it works, because the growth that made it work is what breaks it, so the only durable measure is whether the team is better this month than last.</p>
+  </div>
+
+  <div class="sec">
+    <h2>Key lessons</h2>
+    <ul>
+      <li>Look for the discovery behaviour your users already invented, then productize that instead of building an algorithmic version that takes control away from the person who earned the audience.</li>
+      <li>Put the recommendation decision in the hands of the person your users already trust, and make the ask as small as a single question in the flow they are already in.</li>
+      <li>Tell the recommended party who recommended them and how many readers are coming, since the goodwill that creates is its own acquisition loop.</li>
+      <li>Pilot anything structural with about ten of your best customers before shipping, and keep an invite-only lab so every future feature gets that step.</li>
+      <li>Organize product teams around a customer and a problem that will never be finished, not around a surface that might not exist in two years.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>The tactics, with the numbers</h2>
+    <div class="tac">
+      <p class="tt">Asked writers to pick the newsletters they recommend and surfaced those picks in the subscribe flow, with no algorithm involved.</p>
+      <p class="tr">Millions of new subscriptions across tens of thousands of writers; more than 1 in 3 new subscriptions and about 1 in 10 paid now come from the network.</p>
+      <p class="tp">referral</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Piloted the feature with about ten writers and then built an invite-only Product Lab to test structural changes before release.</p>
+      <p class="tr">Roughly 100 writers in the lab; the shipped version often differs from the original design.</p>
+      <p class="tp">community</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Organized product teams around customers instead of product surfaces, so each team owns a problem that never ends.</p>
+      <p class="tr">Three product teams and four PMs, plus a systems team with no PM, on a base of about 15 engineers.</p>
+      <p class="tp">0 to 1</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Worth quoting</h2>
+    <blockquote>more than one in three new subscriptions across Substack are coming from the Substack network and around one in 10 paid subscriptions now too<cite>Sachin Monga</cite></blockquote>
+        <blockquote>What if we just ask writers, who do you recommend? What if we just put that in the subscribe flow and just made it as simple as possible?<cite>Sachin Monga</cite></blockquote>
+        <blockquote>Recommendations specifically now have driven in the millions of new subscriptions for writers across the board<cite>Sachin Monga</cite></blockquote>
+  </div>
+
+  <p class="note">Summary written from the episode transcript. Numbers and quotes are the guest&rsquo;s own, taken from the recording. Full episode: <a href="https://www.youtube.com/watch?v=zKP2HrMc23s" target="_blank" rel="noopener">Building Substack | Sachin Monga (Substack, Facebook)</a>, Lenny&rsquo;s Podcast, 30 October 2022.</p>
+</main>
+</body>
+</html>

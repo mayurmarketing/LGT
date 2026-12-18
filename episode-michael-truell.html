@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Cursor: $300M ARR with 60 people | Lenny's tactics</title>
+<meta name="description" content="How Cursor shipped in three months, dogfooded until the team lived in its editor, and reached $300M ARR with about 60 people.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23ffffff%27/%3E%3Cpath d=%27M14 44V20h6v18h12v6z%27 fill=%27%23b8492a%27/%3E%3Cpath d=%27M38 44V20h6l6 12 6-12h6v24h-6V31l-6 11-6-11v13z%27 fill=%27%23111111%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css?v=4">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Lenny&rsquo;s <span>Tactics</span></div>
+  <div class="spacer"></div>
+  <a class="counter" href="index.html">All episodes</a>
+</header>
+<main class="ep">
+  <a class="btn quiet back" href="index.html"><span class="arw">&larr;</span> All tactics</a>
+
+  <div class="ep-head">
+    <div class="ep-kicker"><span class="chip stage">1 to 10</span><span class="chip type">product-led</span><span class="chip type">community</span></div>
+    <h1 class="serif">Cursor reached $300M ARR with about 60 people and almost no sales or marketing spend</h1>
+    <p class="who"><b>Michael Truell</b>, Co-founder and CEO of Anysphere, the company behind Cursor. Studied computer science and math at MIT and did AI research at MIT and Google.</p>
+    <div class="meta">
+      <span>1 May 2025</span>
+      <a href="https://www.youtube.com/watch?v=En5cSXgGvZM" target="_blank" rel="noopener">Listen to the episode</a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>What Cursor was doing then</h2>
+    <p>Anysphere started in 2022 out of an exercise rather than a product idea. Truell and his co-founders looked at how AI would change knowledge work over the next decade, then picked an area to attack. They picked wrong first, spending about four months building tools for mechanical engineers, a field none of them knew. When they came back to programming they found the existing AI coding products unambitious, which is how Cursor began.</p>
+    <p>By the time of this conversation Cursor was the fastest growing developer product of its generation: $100 million in annual recurring revenue about 20 months after launch, and $300 million about two years in. The company was around 60 people, weighted heavily toward engineering, research and design, with no large sales organization and no marketing machine behind the growth. That ratio is the thing the episode keeps coming back to.</p>
+  </div>
+
+  <div class="sec">
+    <h2>What Michael actually said</h2>
+    <p>Truell describes the origin as a solution in search of a problem, and he is explicit that it came from two signals rather than a founder's insight. The first was using the beta of GitHub Copilot and finding it was not a demo but the most useful developer tool he had adopted. The second was the scaling papers coming out of OpenAI, which implied that even with no new ideas, models would keep getting better. Those two together told him AI products were now possible and would mature, so the question became which kind of knowledge work to rebuild first.</p>
+    <p>The first answer was wrong. They spent about four months building for mechanical engineers, reasoning that the space was sleepy and uncompetitive, and that coding was too obvious because everyone was already there. The problems showed up immediately: none of the founders were mechanical engineers, so they were reading the field by feel, and making the models useful would have required training their own on data that barely exists on the internet. They walked away and went to the crowded space instead, on the judgment that the people already in it were not ambitious enough about where this was heading.</p>
+    <p>The choice to build a full editor rather than a plug-in or a model rests on one belief: the form factor of programming will change a lot, and the extensibility of existing editors is too limited to follow it. He also rules out the pure agent path, where you describe what you want and a bot builds it, because text lacks precision. The version he is working toward keeps a human gesturing at the logic in something closer to English, with control over every decision, rather than handing the whole job to a model.</p>
+    <p>The build was fast and unglamorous. They hand-rolled an editor from scratch, including language support, navigation, error tracking, a command line and remote servers, and within about five weeks the team had thrown away their previous editor and was living in the new one full time. Once it was even slightly useful they put it in other people's hands for a short beta, then launched about three months after the first line of code. What surprised them was the volume: they had expected to serve a couple hundred people for a long time.</p>
+    <p>That beta is also where the product changed shape. Early feedback showed the hand-rolled foundation was the wrong base, so they moved onto VS Code the way browsers sit on Chromium, and kept iterating in public from there. Truell is careful to say the three-month version was not very good. What carried the company was sustained paranoia about how much better the thing could be, and the refusal to treat the launch as the achievement. Growth has been a consistent exponential, which, he notes, feels slow at the start because the numbers are small.</p>
+    <p>The strategy that produced that growth was subtraction. They spent their time on the product and on hiring, ran support rotations, and deliberately let sales and marketing burn. Nobody was out selling in the early period, and there was no marketing motion behind the first hundred million in revenue. Even at 60 people, the share of engineers, researchers and designers is unusually high, which is why the headcount looks small next to the revenue. He frames it as a company that started lean and product-led and only later built out the business side.</p>
+    <p>The counterintuitive lesson is about models. Truell went in convinced Anysphere would never train its own, since pre-training a model on the whole internet was obviously beyond them and duplicated what others had already done. Today, in his words, every magic moment in Cursor involves a custom model. The first case was autocomplete, which foundation models could not serve: a completion has to arrive in 300 milliseconds, it runs on every keystroke, and the task is predicting a series of diffs rather than the next token. Smaller specialty models also fill in the details of changes the big models sketch.</p>
+    <p>On moats he is unusually candid for a founder in this position. There is no lock-in to build, so the only defense is continuing to make the best thing, and he compares the market to search engines in 1999 and personal computers in the 1970s and 80s, where the ceiling stayed high enough that incumbents could be leapfrogged. He expects one company to own the general tool that builds most of the world's software, plus niches around it. The closing section is about hiring: he thinks they hired too slowly, and that a two-day paid project on a real codebase beats any interview loop.</p>
+  </div>
+
+  <div class="sec">
+    <h2>Key lessons</h2>
+    <ul>
+      <li>Build the thing you and your team will use every day, and do not ship anything that is not useful to you, because dogfooding is what keeps an AI product honest about what the model can actually do.</li>
+      <li>Get a working version into real users' hands in months rather than quarters, and be willing to throw out your foundation when their feedback says it is the wrong one.</li>
+      <li>Spend the early months on product and hiring, and let sales and marketing burn, so the product earns its growth instead of a spend line hiding its weakness.</li>
+      <li>Look at the crowded, obvious space rather than the sleepy one, if the people already there are not ambitious about where the technology is heading.</li>
+      <li>Hire through a multi-day paid project on a real codebase, since it tests the work and whether you want to be around the person, and it scales better than a single onsite.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>The tactics, with the numbers</h2>
+    <div class="tac">
+      <p class="tt">Hand-built the editor, made the whole team live in it full time, then launched a beta within months of the first line of code.</p>
+      <p class="tr">Team lived on the editor after 5 weeks; public launch about 3 months in.</p>
+      <p class="tp">0 to 1</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Let sales and marketing stay unstaffed while the team only built product, keeping the company extremely engineering-heavy.</p>
+      <p class="tr">About 60 people at $300M ARR, where a typical software company with 40 engineers would be over 100 people.</p>
+      <p class="tp">product-led</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Trained small custom models for the jobs the big models could not serve, starting with autocomplete.</p>
+      <p class="tr">Completions in under 300 milliseconds, running on every keystroke.</p>
+      <p class="tp">product-led</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Replaced the interview loop with a two-day paid project on a real mini feature in the actual codebase.</p>
+      <p class="tr">2 days onsite, including meals, before hiring anyone.</p>
+      <p class="tp">0 to 1</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Worth quoting</h2>
+    <blockquote>at this point, every magic moment in Cursor involves a custom model in some way<cite>Michael Truell</cite></blockquote>
+        <blockquote>It was after maybe five weeks that we were living on the editor full-time, and had thrown away our previous editor, and we're using a new one.<cite>Michael Truell</cite></blockquote>
+        <blockquote>The thing that took us by surprise is we thought we would be building for a couple hundred people for a long time. And from the get-go, there was an immediate rush of interest, and a lot of feedback too.<cite>Michael Truell</cite></blockquote>
+  </div>
+
+  <p class="note">Summary written from the episode transcript. Numbers and quotes are the guest&rsquo;s own, taken from the recording. Full episode: <a href="https://www.youtube.com/watch?v=En5cSXgGvZM" target="_blank" rel="noopener">The rise of Cursor: The $300M ARR AI tool that engineers can't stop using | Michael Truell</a>, Lenny&rsquo;s Podcast, 1 May 2025.</p>
+</main>
+</body>
+</html>

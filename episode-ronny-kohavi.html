@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Bing: the 12% revenue win nobody prioritized | Lenny's tactics</title>
+<meta name="description" content="A two-day Bing experiment that promoted the second ad line lifted revenue 12%, about $100 million, and was the biggest revenue win in its history.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23ffffff%27/%3E%3Cpath d=%27M14 44V20h6v18h12v6z%27 fill=%27%23b8492a%27/%3E%3Cpath d=%27M38 44V20h6l6 12 6-12h6v24h-6V31l-6 11-6-11v13z%27 fill=%27%23111111%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css?v=4">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Lenny&rsquo;s <span>Tactics</span></div>
+  <div class="spacer"></div>
+  <a class="counter" href="index.html">All episodes</a>
+</header>
+<main class="ep">
+  <a class="btn quiet back" href="index.html"><span class="arw">&larr;</span> All tactics</a>
+
+  <div class="ep-head">
+    <div class="ep-kicker"><span class="chip stage">10 to 100</span><span class="chip type">product-led</span><span class="chip type">activation</span></div>
+    <h1 class="serif">Bing's biggest revenue win ever came from a two-day experiment nobody wanted to prioritize: promoting the second ad line, worth 12% and about $100 million</h1>
+    <p class="who"><b>Ronny Kohavi</b>, Former VP and technical fellow of relevance at Airbnb, corporate VP at Microsoft where he built the experimentation platform, and director of data mining at Amazon. Author of Trustworthy Online Controlled Experiments.</p>
+    <div class="meta">
+      <span>27 July 2023</span>
+      <a href="https://www.youtube.com/watch?v=hEzpiDuYFoE" target="_blank" rel="noopener">Listen to the episode</a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>What Bing was doing then</h2>
+    <p>Bing in the 2010s was a search engine competing against a much larger incumbent, with a relevance team of hundreds of people and an experimentation platform that ran thousands of tests at a time. It was also a mature product, already optimised for years, which is the hardest kind of product to improve.</p>
+    <p>The backlog was the bottleneck in the other direction. Ideas were rated by expected impact and the low-rated ones sat for months, because a small idea that might move revenue a little was not worth the argument. Bing's ad layout had not changed much, and a proposal to promote the second line of an ad to the first line looked like exactly that kind of small idea.</p>
+  </div>
+
+  <div class="sec">
+    <h2>What Ronny actually said</h2>
+    <p>The idea was to take the second line of an ad and move it above the title, making the title larger. It sat in the backlog for months while higher-rated work went first, because nobody believed it would move anything. What unstuck it was the cost of finding out: an engineer estimated a couple of days of work, got tired of the debate, built it himself, and launched the experiment. Nobody expected much, and the design review had rated it well below other work.</p>
+    <p>Then an alarm fired on the revenue metric. The platform had seen that alarm before, usually from a logging bug or a double-counted number, so the first reaction was to hunt for the bug. There was none. The change increased revenue by about <b>12%</b>, worth roughly <b>$100 million</b> at the time, and it did not hurt the user metrics. It remains the biggest revenue win in Bing's history, and the team spent weeks replicating it and checking the logs before believing the number.</p>
+    <p>That is the exception, and the base rate is what makes the rest of his advice make sense. About <b>two thirds</b> of ideas failed at Microsoft overall. At Bing, already optimised for years, the failure rate was around <b>85%</b>. At Airbnb search it was <b>92%</b>, meaning 8% of ideas moved the metric. Another 10% of experiments are aborted on day one because of a bug or a missed dependency, not because the idea was wrong, so the true cost of a portfolio is higher than the win rate suggests.</p>
+    <p>So the winnings mostly come inch by inch. Bing's relevance team set a target of improving its overall evaluation metric by <b>2% a year</b>, and the chart is a series of 0.1 and 0.2 gains that add up. At Airbnb, 250 experiments in search relevance produced a <b>6%</b> improvement in revenue, which is a big number built out of many small ones. He is explicit that this is why the platform matters more than any single test, and why the team's job is volume rather than genius.</p>
+    <p>The organisational problem is memory. Experiments run, launch or die, and the learning evaporates when the team turns over. His fix is to make the history searchable by keyword, so anyone can ask whether someone has already tried this, and to hold a quarterly meeting on the most surprising experiments, where surprising means the gap between the predicted result and the actual one was large. Losers belong in that meeting as much as winners, because a surprising loss teaches more.</p>
+    <p>One of those losers is his favourite example. A team improved the Windows indexer and proved offline that relevance was better, and the experiment showed relevance was indeed better, while battery life collapsed because the indexer was eating laptop CPU. The lesson is not that the team was wrong, it is that the factor they did not think to measure is the one that decided the outcome, and it only shows up in a live test rather than an offline evaluation.</p>
+    <p>The metric question is where most companies go wrong. Optimising revenue alone invites anyone to plaster the page with ads, so he insists on an overall evaluation criterion that pairs the goal with a countervailing metric. At Bing that meant a constraint on ad real estate, measured in vertical pixels per query, so the team had to make more money inside the same space. At Amazon, pricing the cost of an unsubscribe showed that more than half of the email campaigns being sent were negative.</p>
+    <p>He is equally firm that the platform has to be trustworthy before it is fast. About <b>8%</b> of experiments at Microsoft had a sample ratio mismatch, meaning the randomisation was broken and the result was meaningless, which is why the scorecard now blanks out and forces a click before anyone can present it. And he warns that a p-value of 0.05 is not a probability that you are right: at Airbnb's 8% success rate, it is roughly a <b>26%</b> chance the result is false.</p>
+  </div>
+
+  <div class="sec">
+    <h2>Key lessons</h2>
+    <ul>
+      <li>Take the trivial idea off the backlog and test it, because the cost of finding out is often two days of engineering.</li>
+      <li>Assume most of your ideas will fail, and judge your team on the number of experiments run rather than the hit rate.</li>
+      <li>Pair every goal metric with a countervailing metric, so nobody can win by hurting the user.</li>
+      <li>Check the randomisation split before you read the result, and replicate anything that is significant but not overwhelming.</li>
+      <li>Keep a searchable history of experiments and review the most surprising ones every quarter, losers included.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>The tactics, with the numbers</h2>
+    <div class="tac">
+      <p class="tt">Test the cheap idea instead of debating its priority.</p>
+      <p class="tr">Promoting the second ad line took a couple of days and lifted revenue about 12%, roughly $100 million, the biggest revenue win in Bing's history.</p>
+      <p class="tp">10 to 100</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Budget for a portfolio where most bets lose.</p>
+      <p class="tr">Two thirds of ideas failed at Microsoft, 85% at Bing and 92% in Airbnb search, where 8% of experiments moved the metric.</p>
+      <p class="tp">10 to 100</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Define an OEC that pairs the goal with a countervailing metric.</p>
+      <p class="tr">At Amazon, pricing the lifetime cost of an unsubscribe showed more than half of the email campaigns being sent were negative.</p>
+      <p class="tp">10 to 100</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Screen every experiment for sample ratio mismatch before trusting it.</p>
+      <p class="tr">About 8% of experiments at Microsoft had broken randomisation, and real-time p-value monitoring inflated the false positive rate to roughly 30%.</p>
+      <p class="tp">10 to 100</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Worth quoting</h2>
+    <blockquote>if any figure that looks interesting or different is usually wrong<cite>Ronny Kohavi</cite></blockquote>
+        <blockquote>you have to be ready to understand and agree that most will fail<cite>Ronny Kohavi</cite></blockquote>
+        <blockquote>even small bug fixes, even small changes can sometimes have surprising, unexpected impact<cite>Ronny Kohavi</cite></blockquote>
+  </div>
+
+  <p class="note">Summary written from the episode transcript. Numbers and quotes are the guest&rsquo;s own, taken from the recording. Full episode: <a href="https://www.youtube.com/watch?v=hEzpiDuYFoE" target="_blank" rel="noopener">The ultimate guide to A/B testing | Ronny Kohavi (Airbnb, Microsoft, Amazon)</a>, Lenny&rsquo;s Podcast, 27 July 2023.</p>
+</main>
+</body>
+</html>

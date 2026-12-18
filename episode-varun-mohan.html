@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Windsurf: tripled acceptance by leaving VS Code | Lenny's tactics</title>
+<meta name="description" content="Windsurf's CEO on forking VS Code, hiring only when the team is dehydrated, and selling to 50,000-developer enterprises from year one.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23ffffff%27/%3E%3Cpath d=%27M14 44V20h6v18h12v6z%27 fill=%27%23b8492a%27/%3E%3Cpath d=%27M38 44V20h6l6 12 6-12h6v24h-6V31l-6 11-6-11v13z%27 fill=%27%23111111%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css?v=4">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Lenny&rsquo;s <span>Tactics</span></div>
+  <div class="spacer"></div>
+  <a class="counter" href="index.html">All episodes</a>
+</header>
+<main class="ep">
+  <a class="btn quiet back" href="index.html"><span class="arw">&larr;</span> All tactics</a>
+
+  <div class="ep-head">
+    <div class="ep-kicker"><span class="chip stage">1 to 10</span><span class="chip type">product-led</span><span class="chip type">acquisition</span></div>
+    <h1 class="serif">Windsurf forked VS Code into its own IDE and tripled autocomplete acceptance</h1>
+    <p class="who"><b>Varun Mohan</b>, Co-founder and CEO of Windsurf, formerly Codeium. Previously worked on autonomous vehicles, after studying at MIT.</p>
+    <div class="meta">
+      <span>20 April 2025</span>
+      <a href="https://www.youtube.com/watch?v=5Z0RCxDZdrE" target="_blank" rel="noopener">Listen to the episode</a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>What Windsurf was doing then</h2>
+    <p>Windsurf started life as a GPU infrastructure company, four years before the recording, when AI coding was not a category and ChatGPT did not exist. By the middle of 2022 it had a couple of million in revenue, was managing upwards of 10,000 GPUs, was free cash flow positive, and had eight people. It had raised $28 million on the thesis that deep learning applications would be hard to build and that someone should abstract away the complexity of running them.</p>
+    <p>Then generative models got good, and the thesis underneath the company stopped being true. Codeium was the pivot, a free AI autocomplete product shipped inside every major editor, which grew an enterprise business with companies like Dell and JPMorgan Chase because they wanted the model to understand their own private code. Six months before this episode, the team forked VS Code and built its own editor, because the editor was capping what the AI could do.</p>
+  </div>
+
+  <div class="sec">
+    <h2>What Varun actually said</h2>
+    <p>The origin story is a company that watched its own premise break. Mohan and his co-founder built GPU virtualisation on the assumption that model architectures would stay heterogeneous, the way they were in autonomous vehicles. By mid 2023 everything looked like it was going to be a transformer, which meant the complexity they were selling against was evaporating. If everyone runs the same infrastructure, infrastructure is not a differentiator, so they decided the value would accrue at the application layer. The pivot cost them a profitable business with a couple of million in revenue, 10,000 GPUs under management and $28 million raised, and they told their investors they were abandoning it overnight rather than over a couple of quarters.</p>
+    <p>His framing for holding that kind of decision is to be irrationally optimistic that your work will be differentially important, and uncompromisingly realistic about the evidence as it arrives. He accepts that a lot of the company's hypotheses will be wrong, and the discipline is not being in love with the ideas. Focus is the reason the pivot had to be immediate: if you are spending your attention on something you do not believe is valuable while trying to build the thing you do believe in, you will fail at the thing that matters. He also says each year's engineering output now exceeds everything the company produced before it, which makes every year a new chance to test a different set of hypotheses.</p>
+    <p>Codeium's first product was deliberately simple and deliberately free: an autocomplete model that finished the next few lines as you typed, shipped into VS Code, JetBrains, Eclipse, Visual Studio, Vim and Emacs. Free was affordable because of the infrastructure background, which let them run their own models at a fraction of the cost. Enterprise interest arrived quickly, from Dell and JPMorgan Chase among others, and their requirement was not better autocomplete but a secure deployment that understood the company's own private code. Dell's code bases run over 100 million lines, which is what pushed them into building their own retrieval models.</p>
+    <p>Six months before this episode, they concluded that the editors were the ceiling. If AI is going to write well over 90% of the software, then the developer's time shifts from writing code to reviewing it, and reviewing needs interface that VS Code could not host. His proof is a number: Windsurf Tab shows refactors inline, and when they ported it out of VS Code into their own editor, with the same models underneath, the acceptance rate tripled. He is careful not to claim technology does not matter, only that a good model delivering little value because of the surface it lives in is a product failure, not a model failure.</p>
+    <p>Traction came fast and the team stayed small. Over a million developers tried the product in its first four months, with hundreds of thousands of monthly actives, and the company had around 160 people, of which more than 50 were engineers, more than 80 were go-to-market, and three were in product strategy. The hiring rule is that a role opens only when the function is underwater. He calls the company a dehydrated entity and every hire a little bit of water, and he argues the alternative is worse than the cost: hire when you do not need to and the new people will manufacture work and then persuade the organisation that it matters.</p>
+    <p>That rule is also a prioritisation mechanism. If a team cannot absorb another person, it has to decide which of two things to drop, which forces the same choice on the founders. He tells the company that school rewards a high GPA across every class and companies reward an A+ in the one class that matters, with Fs elsewhere. There is no ownership of headcount, teams move between projects centrally, and the most valuable person is the one who can do the most unreasonable project with the fewest people. The engineering bar is brutal: a take-home that filters roughly 10 to 15 times the candidate pool, with an overall acceptance rate around 0.6%.</p>
+    <p>Enterprise sales was a deliberate early bet rather than a late correction. At the infrastructure company he never hired a seller, and his reason is unusually honest: he was doing the selling himself, could not see how to turn what he was doing into a process, and therefore could not hire someone to scale it. At Codeium, enterprises came inbound, he and a handful of others ran tens of pilots at once through the middle of 2023, and by the end of that year they had a VP of sales. The go-to-market team passed 80 people. His line is that you cannot sell to the Fortune 500 by swiping a credit card.</p>
+    <p>The most unexpected result came from turning the sales team into builders. When Windsurf launched he asked everyone at the company to build an app with it, including sales and partnerships; his head of partnerships built a partner portal instead of buying one, having never built software, and the company has saved over half a million dollars of SaaS it was going to buy. On iteration versus replacement, he says every six to 12 months the product should make the previous form factor look dumb. His arithmetic for hiring more rather than fewer is Amdahl's law: if only 30 of 100 units of engineering time go to writing code and you make that nearly free, you improve the whole by 27%, not 90%.</p>
+  </div>
+
+  <div class="sec">
+    <h2>Key lessons</h2>
+    <ul>
+      <li>Write down the assumption your company depends on, and when the evidence kills it, change the business overnight rather than over two quarters.</li>
+      <li>Open a role only when the team is visibly underwater, and treat the pain as the prioritisation signal rather than a staffing problem.</li>
+      <li>If your product is capped by someone else's surface, own the surface, and measure the difference in the same model's acceptance rate.</li>
+      <li>Hire a sales leader as soon as inbound enterprise pilots show the motion exists, because you cannot sell to large companies by swiping a card.</li>
+      <li>Plan to make your own product look outdated every six to 12 months, and keep a set of bets that users are not asking for.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>The tactics, with the numbers</h2>
+    <div class="tac">
+      <p class="tt">Fork the surface your product is constrained by and measure the lift with the same models.</p>
+      <p class="tr">Porting Windsurf Tab into its own IDE tripled the acceptance rate.</p>
+      <p class="tp">product-led | 1 to 10</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Hire only when a function is underwater, and let the shortage decide what to drop.</p>
+      <p class="tr">160 people, more than 50 engineers, more than 80 in go-to-market, and three in product strategy, with an acceptance rate near 0.6%.</p>
+      <p class="tp">product-led | 1 to 10</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Build the enterprise sales motion as soon as inbound pilots prove it exists.</p>
+      <p class="tr">A VP of sales by the end of 2023 and more than 80 people in go-to-market.</p>
+      <p class="tp">acquisition | 1 to 10</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Ask the whole company, sales included, to build with the product instead of buying software.</p>
+      <p class="tr">Over half a million dollars of SaaS the company was going to buy has been replaced by apps the team built.</p>
+      <p class="tp">product-led | 10 to 100</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Worth quoting</h2>
+    <blockquote>We should be cannibalizing the existing state of our product every six to 12 months.<cite>Varun Mohan</cite></blockquote>
+        <blockquote>I want the company to almost be like this dehydrated entity.<cite>Varun Mohan</cite></blockquote>
+        <blockquote>if we don't innovate and do crazy things, we're going to die<cite>Varun Mohan</cite></blockquote>
+  </div>
+
+  <p class="note">Summary written from the episode transcript. Numbers and quotes are the guest&rsquo;s own, taken from the recording. Full episode: <a href="https://www.youtube.com/watch?v=5Z0RCxDZdrE" target="_blank" rel="noopener">Building a magical AI code editor used by over 1m developers in 4 months: Inside Windsurf</a>, Lenny&rsquo;s Podcast, 20 April 2025.</p>
+</main>
+</body>
+</html>

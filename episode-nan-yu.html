@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Linear: ship at 10% of the timeline, say no to bloat | Lenny's tactics</title>
+<meta name="description" content="How Linear ships a working version in the first 10% of a project, refuses reporting features that hurt ICs, and treats launch windows as scarce.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23ffffff%27/%3E%3Cpath d=%27M14 44V20h6v18h12v6z%27 fill=%27%23b8492a%27/%3E%3Cpath d=%27M38 44V20h6l6 12 6-12h6v24h-6V31l-6 11-6-11v13z%27 fill=%27%23111111%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css?v=4">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Lenny&rsquo;s <span>Tactics</span></div>
+  <div class="spacer"></div>
+  <a class="counter" href="index.html">All episodes</a>
+</header>
+<main class="ep">
+  <a class="btn quiet back" href="index.html"><span class="arw">&larr;</span> All tactics</a>
+
+  <div class="ep-head">
+    <div class="ep-kicker"><span class="chip stage">1 to 10</span><span class="chip type">positioning</span><span class="chip type">product-led</span></div>
+    <h1 class="serif">Linear ships a working version in the first 10% of a project and says no to the reporting features that make software bloated</h1>
+    <p class="who"><b>Nan Yu</b>, Head of product at Linear. Previously led product at Mode and worked at Everlane.</p>
+    <div class="meta">
+      <span>30 January 2025</span>
+      <a href="https://www.youtube.com/watch?v=nTr21kgCFF4" target="_blank" rel="noopener">Listen to the episode</a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>What Linear was doing then</h2>
+    <p>Linear started because Karri Saarinen kept watching people at Coinbase and Airbnb fight the project management tools they had to use, and saw how much of the daily pleasure of building software those tools removed. It entered a category with entrenched incumbents, and Lenny's own reader survey put it first among tools people would switch to if IT allowed it, which is a strange kind of product market fit for enterprise software.</p>
+    <p>The company stays deliberately small, and that constraint runs through everything in this episode. Small teams cannot action every idea, so they maintain a standing backlog of 20 or 30 opportunities and take one on only when they understand it well enough. Growth has come from mid-market startups first and then larger companies, with enterprise leading the other segments.</p>
+  </div>
+
+  <div class="sec">
+    <h2>What Nan actually said</h2>
+    <p>Yu does not accept the trade-off between speed and quality. His argument is that people hear speed and think rushing or sloppiness, when the better read is competence: at the top of any craft, how fast someone works tells you how good the output will be, because the iterations are where quality comes from. Concretely, a project gets a rough time budget, and by the time <b>10%</b> of it has passed there is something working that tests the key hypothesis. If you find out at 80% that an assumption was wrong, the deadline moves and marketing is unhappy.</p>
+    <p>The delivery method is a widening circle of users. Internal first, since Linear runs on Linear, then an early access group once the feature will not corrupt data or look broken, then more beta audiences, then general availability. If nobody engages with it at the early stage, that is the signal that it missed. The first version is a best guess in the general direction, and nobody is expected to sand it down, which is what makes shipping in week one possible at all.</p>
+    <p>The other half of the system is what they refuse to build. There is one category of request Linear says no to without debate: customization features that a middle manager wants so reporting gets a little easier, at the cost of making the IC workflow worse. Yu calls it a false trade-off and argues the buyer does not actually win, because the engineer whose performance review is based on code contribution will simply stop filling in the fields, and then the reports are wrong anyway.</p>
+    <p>The Customer Requests feature shows what happens when you dig instead of refusing flatly. People kept asking for custom fields, and when the team asked what they were trying to do, <b>40%</b> of the answers were some version of: a customer like Walmart asked for this feature and I need to track it. The native answer was to connect the support tools and CRM, pull in the customer's own words, and tag the issue automatically, so nobody has to maintain a field and the engineer building it can read the actual email.</p>
+    <p>Discovery is emotional rather than analytical. His stated goal on a customer call is to feel bad the same way the customer feels bad, and he gets there by asking from angles that make the account executive wonder what he is doing. One customer described marking a project for December 30th because it was a Q4 project, then watching marketing panic about shipping on a holiday. Linear's answer was target dates at whatever granularity you are willing to promise: a month, a quarter, a half.</p>
+    <p>The backlog is where conviction gets built. Twenty or thirty product opportunities sit there, each with a maintained analysis of what the team currently understands about the problem, so the model is not trapped in one PM's head. Capacity planning is the example: managers run it on elaborate spreadsheets, the team has ideas about how to use Linear's own data, and it has not been cracked yet. The question they ask is not whether a solution exists but how much of the problem to take on.</p>
+    <p>Creativity is treated as a search-space problem. Ask how extreme a version of the idea you can design, throw out cost and practicality, and you find options your defaults were hiding. Yu's framing is that the biggest risk in a product decision is not choosing badly between three options, it is that the right option was a fourth one in a corner nobody looked in. That is also how they avoid the bloat that kills tools in this category: they look for the version that serves the IC and the buyer at once.</p>
+    <p>Deadlines are scarce and absolute. He does almost no estimating; instead the early working version puts the team in a position to make a real go or no-go call at the end. When a deadline exists, usually tied to a launch, it is a P0 and engineers are not pulled off it, while the PM cuts scope to make it possible. His reason is that a year offers roughly 50 weekly chances to say something to an audience, 12 monthly ones and four big quarterly ones, and a missed slot does not come back.</p>
+  </div>
+
+  <div class="sec">
+    <h2>Key lessons</h2>
+    <ul>
+      <li>Get a working, imperfect version in front of internal users by 10% of the project's time budget, then widen the audience as quality allows.</li>
+      <li>Name the feature requests you will always refuse, and refuse the ones that trade IC workflow for manager reporting.</li>
+      <li>Ask what a customer is actually trying to do before building the field, screen or setting they asked for.</li>
+      <li>Let people commit to a target date at the granularity they are willing to promise instead of forcing false precision.</li>
+      <li>Keep a backlog of understood opportunities so that when you take one on, you are not starting from zero.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>The tactics, with the numbers</h2>
+    <div class="tac">
+      <p class="tt">Ship something working by 10% of the time budget and grow the audience from internal to beta to GA.</p>
+      <p class="tr">10% of the time budget spent means a working version exists; by week one of a month-long project there is something that tests the key hypothesis.</p>
+      <p class="tp">product-led</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Refuse customization that makes manager reporting easier at the cost of the IC workflow, and say why the trade-off is false.</p>
+      <p class="tr">40% of custom-field requests were really 'I have a customer', which became the native Customer Requests feature.</p>
+      <p class="tp">positioning</p>
+    </div>
+        <div class="tac">
+      <p class="tt">Replace precise ship dates with target dates at the granularity the team will actually promise.</p>
+      <p class="tr">A December project, a Q4 project, or second half of 2024 instead of a single day.</p>
+      <p class="tp">retention</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Worth quoting</h2>
+    <blockquote>What they should be indexing on is being really competent.<cite>Nan Yu</cite></blockquote>
+        <blockquote>My goal is to feel bad in the same way that customers feel bad.<cite>Nan Yu</cite></blockquote>
+        <blockquote>The stuff that we absolutely have to say no to is the exact kind of thing that leads to this bloatedness that makes ICs hate their lives.<cite>Nan Yu</cite></blockquote>
+  </div>
+
+  <p class="note">Summary written from the episode transcript. Numbers and quotes are the guest&rsquo;s own, taken from the recording. Full episode: <a href="https://www.youtube.com/watch?v=nTr21kgCFF4" target="_blank" rel="noopener">Linear’s secret to building beloved B2B products | Nan Yu (Head of Product)</a>, Lenny&rsquo;s Podcast, 30 January 2025.</p>
+</main>
+</body>
+</html>
