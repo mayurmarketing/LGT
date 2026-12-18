@@ -4,7 +4,7 @@ A single page that answers one question: what did each company on Lenny's Podcas
 
 **Live: https://mayurmarketing.github.io/lenny-growth-tactics/**
 
-72 tactics from 65 episodes, across 62 companies. Every entry carries the company, the person who said it and their role, the move in one line, the number the episode gave, and a link to the episode. Filter by company, stage or tactic type, or search across all of it.
+74 tactics from 65 episodes, across 62 companies. Every entry carries the company, the person who said it and their role, the move in one line, the number the episode gave, and a link to the episode. Filter by company, stage or tactic type, or search across all of it.
 
 ## What is in here
 
@@ -14,6 +14,7 @@ A single page that answers one question: what did each company on Lenny's Podcas
 | `index.html` | The page. No framework, no build step. |
 | `app.css` | Styling, dark and phone-first. |
 | `app.js` | Loads `data.json`, filters it, renders it. |
+| `episode-superhuman.html` | The first full episode page. Entries carry an optional `page` field that links a card to its episode page. |
 
 ## The schema
 
