@@ -4,7 +4,7 @@ A single page that answers one question: what did each company on Lenny's Podcas
 
 **Live: https://mayurmarketing.github.io/lenny-growth-tactics/**
 
-60 tactics from 53 episodes, across 51 companies. Every entry carries the company, the person who said it and their role, the move in one line, the number the episode gave, and a link to the episode. Filter by company, stage or tactic type, or search across all of it.
+72 tactics from 65 episodes, across 62 companies. Every entry carries the company, the person who said it and their role, the move in one line, the number the episode gave, and a link to the episode. Filter by company, stage or tactic type, or search across all of it.
 
 ## What is in here
 

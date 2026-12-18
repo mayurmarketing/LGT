@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-18",
- "count": 60,
- "episodes": 53,
- "companies": 51,
+ "count": 72,
+ "episodes": 65,
+ "companies": 62,
  "types": [
   "acquisition",
   "activation",
@@ -355,6 +355,19 @@
    "date": "2023-05-12"
   },
   {
+   "company": "AI pricing",
+   "person": "Madhavan Ramanujam",
+   "role": "pricing advisor (Monetizing Innovation)",
+   "stage": "1-10",
+   "stage_label": "1 to 10",
+   "type": "positioning",
+   "tactic": "Do not anchor an AI product at a low monthly number, because you train customers on it and never recover.",
+   "result": "He says hybrid pricing is now the most common model in AI, not flat seats and not pure usage.",
+   "source_url": "https://www.youtube.com/watch?v=NR85H55eYkM",
+   "episode": "Pricing your AI product: Lessons from 400+ companies and 50 unicorns | Madhavan",
+   "date": "2025-07-27"
+  },
+  {
    "company": "Autobooks",
    "person": "Georgiana Laudi",
    "role": "customer-led growth consultant",
@@ -394,6 +407,32 @@
    "date": "2025-11-02"
   },
   {
+   "company": "Channel strategy",
+   "person": "Adam Grenier",
+   "role": "growth lead (Uber, MasterClass)",
+   "stage": "1-10",
+   "stage_label": "1 to 10",
+   "type": "product-led",
+   "tactic": "Fix the channel you already have before you add a new one.",
+   "result": "He argues that assuming a new channel will fix the problem is the most common growth mistake.",
+   "source_url": "https://www.youtube.com/watch?v=-PDsvl2WCZU",
+   "episode": "When to invest in new acquisition channels | Adam Grenier (Uber, MasterClass)",
+   "date": "2022-09-15"
+  },
+  {
+   "company": "Cursor",
+   "person": "Michael Truell",
+   "role": "co-founder and CEO",
+   "stage": "1-10",
+   "stage_label": "1 to 10",
+   "type": "product-led",
+   "tactic": "Build the tool for your own team first, and never ship anything you would not use yourself.",
+   "result": "$0 to $100M ARR in about a year and a half.",
+   "source_url": "https://www.youtube.com/watch?v=En5cSXgGvZM",
+   "episode": "The rise of Cursor: The $300M ARR AI tool that engineers can’t stop using",
+   "date": "2025-05-01"
+  },
+  {
    "company": "DoorDash",
    "person": "Gokul Rajaram",
    "role": "executive",
@@ -418,6 +457,19 @@
    "source_url": "https://www.youtube.com/watch?v=IHwS2By9UKM",
    "episode": "10 growth tactics that never work | Elena Verna (Amplitude, Miro, Dropbox,",
    "date": "2025-01-19"
+  },
+  {
+   "company": "Facebook",
+   "person": "Sachin Monga",
+   "role": "product lead, growth",
+   "stage": "1-10",
+   "stage_label": "1 to 10",
+   "type": "product-led",
+   "tactic": "Show people the people they already know: the People You May Know unit named eight obvious connections in the feed.",
+   "result": "The unit listed eight people you obviously know, and it became one of the biggest growth surfaces.",
+   "source_url": "https://www.youtube.com/watch?v=zKP2HrMc23s",
+   "episode": "Building Substack | Sachin Monga (Substack, Facebook)",
+   "date": "2022-10-30"
   },
   {
    "company": "Facebook / Lyft / Reddit",
@@ -628,6 +680,19 @@
    "date": "2022-07-21"
   },
   {
+   "company": "TytoCare",
+   "person": "Kristen Berman",
+   "role": "behavioural scientist (Irrational Labs)",
+   "stage": "1-10",
+   "stage_label": "1 to 10",
+   "type": "product-led",
+   "tactic": "Cut the open-text field from the form and ask a structured question instead.",
+   "result": "Conversion improved by 40% page over page.",
+   "source_url": "https://www.youtube.com/watch?v=u53fplD_C30",
+   "episode": "Using behavioral science to improve your product | Kristen Berman (Irrational",
+   "date": "2022-10-02"
+  },
+  {
    "company": "Uber (uberPOOL)",
    "person": "Brian Tolkin",
    "role": "head of product",
@@ -667,6 +732,19 @@
    "date": "2023-05-28"
   },
   {
+   "company": "Airbnb",
+   "person": "Uri Levine",
+   "role": "co-founder, Waze",
+   "stage": "10-100",
+   "stage_label": "10 to 100",
+   "type": "product-led",
+   "tactic": "Word of mouth can carry a product people use only a few times a year, so do not write it off when frequency is low.",
+   "result": "Airbnb grew mostly on word of mouth despite low booking frequency.",
+   "source_url": "https://www.youtube.com/watch?v=lQdogVBHMdA",
+   "episode": "A founder’s guide to crisis management | Uri Levine (Waze co-founder, serial",
+   "date": "2025-02-16"
+  },
+  {
    "company": "Ancestry",
    "person": "Deb Liu",
    "role": "CEO",
@@ -691,6 +769,32 @@
    "source_url": "https://www.youtube.com/watch?v=Pm7QSWDIEUc",
    "episode": "How to achieve hypergrowth in your business and career | Carilu Dietrich (Atlassian)",
    "date": "2023-04-30"
+  },
+  {
+   "company": "Atlassian and others",
+   "person": "Geoffrey Moore",
+   "role": "author, Crossing the Chasm",
+   "stage": "10-100",
+   "stage_label": "10 to 100",
+   "type": "content",
+   "tactic": "Expect to add a sales team even if you are product-led, and plan the handoff before it becomes urgent.",
+   "result": "He says 100% of product-led growth companies end up building a sales team, Atlassian included.",
+   "source_url": "https://www.youtube.com/watch?v=RBbINB5HSHk",
+   "episode": "Geoffrey Moore on finding your beachhead, crossing the chasm, and dominating",
+   "date": "2024-01-25"
+  },
+  {
+   "company": "Confluent",
+   "person": "Shaun Clowes",
+   "role": "chief product officer",
+   "stage": "10-100",
+   "stage_label": "10 to 100",
+   "type": "product-led",
+   "tactic": "Keep a global holdout group that is held out of every experiment, so you can see the cumulative effect of everything you shipped.",
+   "result": "A permanent global holdout outside the experiment platform.",
+   "source_url": "https://www.youtube.com/watch?v=yVS1gTAQYSU",
+   "episode": "Why great AI products are all about the data | Shaun Clowes (CPO at Confluent)",
+   "date": "2024-12-29"
   },
   {
    "company": "Duolingo",
@@ -745,6 +849,45 @@
    "date": "2023-10-29"
   },
   {
+   "company": "Microsoft / Airbnb",
+   "person": "Ronny Kohavi",
+   "role": "VP and technical fellow, experimentation",
+   "stage": "10-100",
+   "stage_label": "10 to 100",
+   "type": "product-led",
+   "tactic": "Plan for most experiments to lose, and keep running them anyway.",
+   "result": "92% of experiments failed to improve the metric they targeted; 8% won. He argues that without testing, 70% of what you ship is hurting the business.",
+   "source_url": "https://www.youtube.com/watch?v=hEzpiDuYFoE",
+   "episode": "The ultimate guide to A/B testing | Ronny Kohavi (Airbnb, Microsoft, Amazon)",
+   "date": "2023-07-27"
+  },
+  {
+   "company": "Netflix",
+   "person": "Gibson Biddle",
+   "role": "VP Product",
+   "stage": "10-100",
+   "stage_label": "10 to 100",
+   "type": "product-led",
+   "tactic": "Say no to features that only a couple of percent of customers would ever use, however loudly they ask.",
+   "result": "He calls them \"two percenters\" and treats them as a retention trap.",
+   "source_url": "https://www.youtube.com/watch?v=X-83gvgVaWc",
+   "episode": "35 years of product design wisdom from Apple, Disney, Pinterest and beyond",
+   "date": "2025-06-12"
+  },
+  {
+   "company": "Nubank",
+   "person": "Jag Duggal",
+   "role": "chief product officer",
+   "stage": "10-100",
+   "stage_label": "10 to 100",
+   "type": "product-led",
+   "tactic": "Build the product so customers recruit the next customer, and treat word of mouth as the primary channel rather than a happy side effect.",
+   "result": "80% to 90% of Nubank's growth comes through word of mouth.",
+   "source_url": "https://www.youtube.com/watch?v=8A7wXK2MncQ",
+   "episode": "Be fundamentally different, not incrementally better | Jag Duggal (Nubank,",
+   "date": "2024-05-16"
+  },
+  {
    "company": "Pinterest / TikTok",
    "person": "Sarah Tavel",
    "role": "partner, Benchmark",
@@ -769,6 +912,19 @@
    "source_url": "https://www.youtube.com/watch?v=xvQadImf568",
    "episode": "How to price your product | Naomi Ionita (Menlo Ventures)",
    "date": "2023-01-12"
+  },
+  {
+   "company": "Shopify",
+   "person": "Archie Abrams",
+   "role": "VP Growth",
+   "stage": "10-100",
+   "stage_label": "10 to 100",
+   "type": "paid",
+   "tactic": "Hold out 5% of users from every change each quarter so you can see the long-term effect, not just the launch-week lift.",
+   "result": "A standing 5% holdout on all changes, plus a 50/50 split for changes that only affect new merchants.",
+   "source_url": "https://www.youtube.com/watch?v=LpbBzmXrzEY",
+   "episode": "How to speak more confidently and persuasively | Matt Abrahams (professor,",
+   "date": "2024-03-31"
   },
   {
    "company": "Webflow",
