@@ -27,20 +27,27 @@
       <input id="q" type="search" placeholder="Search tactics, companies, people" autocomplete="off" aria-label="Search">
     </div>
     <div class="selects">
-      <label class="sel"><span>Company</span>
-        <select id="company"><option value="">All</option></select>
-      </label>
-      <label class="sel"><span>Stage</span>
-        <select id="stage">
-          <option value="">All</option>
-          <option value="0-1">0 to 1</option>
-          <option value="1-10">1 to 10</option>
-          <option value="10-100">10 to 100</option>
-        </select>
-      </label>
-      <label class="sel"><span>Type</span>
-        <select id="type"><option value="">All</option></select>
-      </label>
+      <div class="sel" data-dd="company">
+        <span id="lbl-company">Company</span>
+        <button class="dd-btn" id="btn-company" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-company btn-company">
+          <span class="dd-val" id="val-company">All</span><span class="dd-chev" aria-hidden="true"></span>
+        </button>
+        <ul class="dd-panel" id="panel-company" role="listbox" aria-labelledby="lbl-company" hidden></ul>
+      </div>
+      <div class="sel" data-dd="stage">
+        <span id="lbl-stage">Stage</span>
+        <button class="dd-btn" id="btn-stage" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-stage btn-stage">
+          <span class="dd-val" id="val-stage">All</span><span class="dd-chev" aria-hidden="true"></span>
+        </button>
+        <ul class="dd-panel" id="panel-stage" role="listbox" aria-labelledby="lbl-stage" hidden></ul>
+      </div>
+      <div class="sel" data-dd="type">
+        <span id="lbl-type">Type</span>
+        <button class="dd-btn" id="btn-type" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-type btn-type">
+          <span class="dd-val" id="val-type">All</span><span class="dd-chev" aria-hidden="true"></span>
+        </button>
+        <ul class="dd-panel" id="panel-type" role="listbox" aria-labelledby="lbl-type" hidden></ul>
+      </div>
     </div>
     <div class="rowline">
       <div class="showing" id="showing"></div>
