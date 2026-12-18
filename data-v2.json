@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-18",
- "count": 74,
+ "count": 71,
  "episodes": 65,
  "companies": 62,
  "types": [
@@ -339,34 +339,6 @@
    "page": ""
   },
   {
-   "company": "tbh / Gas",
-   "person": "Nikita Bier",
-   "role": "founder",
-   "stage": "0-1",
-   "stage_label": "0 to 1",
-   "type": "referral",
-   "tactic": "Validate in a fixed sequence: will people use the core flow, will they spread it inside their peer group, will it hop peer groups.",
-   "result": "About 65% of users grant contact access on the permission screen, so the graph is there to be used.",
-   "source_url": "https://www.youtube.com/watch?v=4PhfAbRQpbI",
-   "episode": "Driving alignment within teams, work-life balance, and the changing PM landscape",
-   "date": "2023-04-06",
-   "page": "episode-nikita-miller.html"
-  },
-  {
-   "company": "tbh / Gas",
-   "person": "Nikita Bier",
-   "role": "founder",
-   "stage": "0-1",
-   "stage_label": "0 to 1",
-   "type": "product-led",
-   "tactic": "When you hit a milestone, say it publicly that same week.",
-   "result": "He announced hitting number one in the App Store on Twitter while he still expected the app to die.",
-   "source_url": "https://www.youtube.com/watch?v=4PhfAbRQpbI",
-   "episode": "Driving alignment within teams, work-life balance, and the changing PM landscape",
-   "date": "2023-04-06",
-   "page": "episode-nikita-miller.html"
-  },
-  {
    "company": "Wise",
    "person": "Nilan Peiris",
    "role": "chief product officer",
@@ -645,20 +617,6 @@
    "episode": "The new AI growth playbook for 2026 | How Lovable hit $200M ARR in one year",
    "date": "2025-12-18",
    "page": "episode-elena-verna-40.html"
-  },
-  {
-   "company": "Platform choice",
-   "person": "Brian Balfour",
-   "role": "growth advisor (Reforge)",
-   "stage": "1-10",
-   "stage_label": "1 to 10",
-   "type": "positioning",
-   "tactic": "Pick the platform by the share of money, not the share of devices.",
-   "result": "Android had about 70% of devices but only about 30% of the market.",
-   "source_url": "https://www.youtube.com/watch?v=cX4cL6B-_aU",
-   "episode": "Why ChatGPT will be the next big growth channel (and how to capitalize on it)",
-   "date": "2025-08-17",
-   "page": "episode-brian-balfour.html"
   },
   {
    "company": "PR",
